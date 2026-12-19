@@ -1,32 +1,32 @@
 ---
 title: Примеры
-source: 1c8742787f4c
+source: 513e747955d6
 ---
 
 Программы, которые можно читать и запускать на плате, каждая — с полным исходником.
 
 | Программа | Что показывает |
 |---|---|
-| [`hello.c`](dev/examples/hello-c) | Библиотека C и Lua: printf, UTF-8, 64-битные числа, файлы, часы. |
-| [`fkdemo.c`](dev/examples/fkdemo-c) | Текстовый экран и клавиши `<fk.h>`. |
-| [`gfx.c`](dev/examples/gfx-c) | Все графические режимы по очереди. |
-| [`gfx.lua`](dev/examples/gfx-lua) | Все графические режимы по очереди, из Lua. |
-| [`devices.c`](dev/examples/devices-c) | Часы, геймпады, мышь, звуковой сигнал, разъём расширения: GPIO, ШИМ, I2C, SPI. |
-| [`net.c`](dev/examples/net-c) | Состояние Wi-Fi, DNS, страница по HTTP, сокет TCP вручную. |
-| [`threads.c`](dev/examples/threads-c) | Три потока считают каждый в своём темпе, пока main ждёт клавишу. |
-| [`music.c`](dev/examples/music-c) | MP3, FLAC, WAV или MOD в фоне, эффект поверх. |
-| [`demos/fire.c`](dev/examples/demos-fire-c) | Огонь из демосцены, 320x240 в 256 цветах. |
-| [`demos/plasma.c`](dev/examples/demos-plasma-c) | Сложенные синусоиды с вращением палитры. |
-| [`demos/stars.c`](dev/examples/demos-stars-c) | Полёт сквозь 900 звёзд при 640x480. |
-| [`demos/rotozoom.c`](dev/examples/demos-rotozoom-c) | Картинка поворачивается и масштабируется, и идёт рябью, как вода. |
-| [`demos/mode7.c`](dev/examples/demos-mode7-c) | Пол в перспективе, который поворачивается. |
-| [`demos/road.c`](dev/examples/demos-road-c) | Гоночная дорога с поворотами и полосами. |
-| [`games/tetris.c`](dev/examples/games-tetris-c) | Падающие блоки в текстовом режиме, с уровнями и звуком. |
-| [`games/snake.c`](dev/examples/games-snake-c) | Змейка растёт на яблоках и ускоряется. |
-| [`games/breakout.c`](dev/examples/games-breakout-c) | Ракетка, мяч и цветные кирпичи при 320x240 на двух буферах. |
-| [`lua/life.lua`](dev/examples/lua-life-lua) | «Жизнь» Конвея. |
-| [`utils/hexdump.c`](dev/examples/utils-hexdump-c) | Файл в hex, по экрану за раз. |
-| [`bbcbasic/mandel.bas`](dev/examples/bbcbasic-mandel-bas) | Множество Мандельброта на BBC BASIC. |
+| [`hello.c`](examples/hello-c) | Библиотека C и Lua: printf, UTF-8, 64-битные числа, файлы, часы. |
+| [`fkdemo.c`](examples/fkdemo-c) | Текстовый экран и клавиши `<fk.h>`. |
+| [`gfx.c`](examples/gfx-c) | Все графические режимы по очереди. |
+| [`gfx.lua`](examples/gfx-lua) | Все графические режимы по очереди, из Lua. |
+| [`devices.c`](examples/devices-c) | Часы, геймпады, мышь, звуковой сигнал, разъём расширения: GPIO, ШИМ, I2C, SPI. |
+| [`net.c`](examples/net-c) | Состояние Wi-Fi, DNS, страница по HTTP, сокет TCP вручную. |
+| [`threads.c`](examples/threads-c) | Три потока считают каждый в своём темпе, пока main ждёт клавишу. |
+| [`music.c`](examples/music-c) | MP3, FLAC, WAV или MOD в фоне, эффект поверх. |
+| [`demos/fire.c`](examples/demos-fire-c) | Огонь из демосцены, 320x240 в 256 цветах. |
+| [`demos/plasma.c`](examples/demos-plasma-c) | Сложенные синусоиды с вращением палитры. |
+| [`demos/stars.c`](examples/demos-stars-c) | Полёт сквозь 900 звёзд при 640x480. |
+| [`demos/rotozoom.c`](examples/demos-rotozoom-c) | Картинка поворачивается и масштабируется, и идёт рябью, как вода. |
+| [`demos/mode7.c`](examples/demos-mode7-c) | Пол в перспективе, который поворачивается. |
+| [`demos/road.c`](examples/demos-road-c) | Гоночная дорога с поворотами и полосами. |
+| [`games/tetris.c`](examples/games-tetris-c) | Падающие блоки в текстовом режиме, с уровнями и звуком. |
+| [`games/snake.c`](examples/games-snake-c) | Змейка растёт на яблоках и ускоряется. |
+| [`games/breakout.c`](examples/games-breakout-c) | Ракетка, мяч и цветные кирпичи при 320x240 на двух буферах. |
+| [`lua/life.lua`](examples/lua-life-lua) | «Жизнь» Конвея. |
+| [`utils/hexdump.c`](examples/utils-hexdump-c) | Файл в hex, по экрану за раз. |
+| [`bbcbasic/mandel.bas`](examples/bbcbasic-mandel-bas) | Множество Мандельброта на BBC BASIC. |
 
 Всё здесь работает на плате как есть: Enter на файле в менеджере,
 `run FILE [args]` в командной строке или Ctrl+F9 в IDE. Исходники C
@@ -42,7 +42,7 @@ source: 1c8742787f4c
 `js/`, `lisp/`, `pascal/` (`graph.pas`: BGI), `forth/`, `wren/`, `perl/`
 (`modules.pl`: собственные модули Perl), `tcl/`, `berry/`, `scheme/`, `asm/`,
 `java/` (`Stars`, `Bench`, `Oops`; их классы делаются на ПК скриптом
-`java/build.sh`) ([языки](dev/languages)).
+`java/build.sh`) ([языки](languages)).
 
 ## Игры (`/frankdev/games`)
 

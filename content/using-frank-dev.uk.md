@@ -1,6 +1,6 @@
 ---
 title: Робота з frank-dev
-source: efb057430692
+source: dfe20bc7bd59
 ---
 
 ## Менеджер
@@ -55,10 +55,10 @@ Alt+Shift перемикає її (у налаштуваннях — Ctrl+Shift 
 | `edit [file]` | IDE |
 | `run file [args]` | запустити сирець C (компілюється TinyCC у пам'яті), проєкт (`.rsp`), скрипт Lua, об'єкт (`.elf`, `.o`) або програму PicoMite (`.app`) |
 | `tcc ...` | власний командний рядок TinyCC (`tcc -c x.c`, `tcc -o x.elf a.c b.c`) |
-| `gcc ...` | gcc 2.95.3 ([як писати програми](dev/programming)) |
+| `gcc ...` | gcc 2.95.3 ([як писати програми](writing-programs)) |
 | `uf2 file [-o x.uf2] [-b board] [-c cpu] [-p psram] [-f flash]` | сирець C, проєкт, об'єкт або скрипт Lua як окрема прошивка, для цієї плати чи іншої (`uf2 -l` — список; [нижче](#програма-як-прошивка)) |
 | `lua [file]` | Lua: скрипт або запрошення (`=expr` друкує, Ctrl+Z — вихід) |
-| `lang` | мови на картці ([мови](dev/languages)); `python [file]`, `basic [file]`... запускає одну з них |
+| `lang` | мови на картці ([мови](languages)); `python [file]`, `basic [file]`... запускає одну з них |
 | `net [scan \| join SSID PASSWORD \| off \| dns HOST \| get URL [FILE]]` | мережа |
 | `font [vga \| terminus]` | шрифт екрана |
 | `mode 640 \| 800` | роздільна здатність |
@@ -136,7 +136,7 @@ Primary file змушує Ctrl+F9 і F9 працювати з проєктом, 
 `run script.lua`, Enter на ньому, Ctrl+F9 в IDE (помилки потрапляють у Messages, з
 рядком) або просто `lua` для запрошення. Lua 5.4 без змін; `io`, `os` і
 `print` — плати (файли на картці, годинник, екран), а `fk` — це API
-([API](dev/api)). Ctrl+C зупиняє будь-який цикл.
+([API](fk-api)). Ctrl+C зупиняє будь-який цикл.
 
 ## Інші мови
 
@@ -145,7 +145,7 @@ Tcl, Berry, Scheme, Java і асемблер Thumb запускаються з �
 Enter на файлі, Ctrl+F9 в IDE або їхніми командами (`basic`, `python`, `js`,
 `lisp`, `pascal`, `forth`, `wren`, `perl`, `tcl`, `berry`, `scheme`, `java`,
 `asm`; без аргументів — запрошення; класи Java компілюються на ПК). `lang`
-виводить їхній список. На сторінці [мови](dev/languages) — кожна з них і як
+виводить їхній список. На сторінці [мови](languages) — кожна з них і як
 додати ще одну.
 
 ## Мережа
@@ -154,7 +154,7 @@ Enter на файлі, Ctrl+F9 в IDE або їхніми командами (`b
 зберігається в налаштуваннях і під'єднується при кожному завантаженні. У командному рядку:
 `net` (стан), `net scan`, `net join SSID PASSWORD`, `net off`, `net dns HOST`,
 `net get URL [FILE]`. Програми отримують Wi-Fi, DNS, чотири сокети (TCP, TLS,
-UDP) і HTTP GET ([API](dev/api)).
+UDP) і HTTP GET ([API](fk-api)).
 
 Щойно модуль відповів, зв'язок переходить з 115200 на 921600 бод
 (`AT+BAUD` у frank-netcard), близько 90 КБ/с: вистачає на потік радіо 128 кбіт/с;
@@ -187,7 +187,7 @@ Heretic, Hexen, ScummVM, zip, unzip, gzip, tar, SQLite, curl, інтернет-�
 режимі потоку на своєму стеку, як на PicoMite, а Ctrl+C повідомляється її
 `poll()`; якщо вона перестає його викликати, Ctrl+Break, а через 2 с ще раз,
 однаково її завершить. Чого немає: COM-портів, аналогових входів, модулів USER.
-Як написати таку програму: [як писати програми](dev/programming#програми-picomite).
+Як написати таку програму: [як писати програми](writing-programs#програми-picomite).
 
 ## Setup (Win+F12)
 

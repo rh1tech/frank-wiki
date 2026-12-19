@@ -1,32 +1,32 @@
 ---
 title: Прыклады
-source: 1c8742787f4c
+source: 513e747955d6
 ---
 
 Праграмы, якія можна чытаць і запускаць на плаце, кожная — з поўным зыходнікам.
 
 | Праграма | Што паказвае |
 |---|---|
-| [`hello.c`](dev/examples/hello-c) | Бібліятэка C і Lua: printf, UTF-8, 64-бітныя лікі, файлы, гадзіннік. |
-| [`fkdemo.c`](dev/examples/fkdemo-c) | Тэкставы экран і клавішы `<fk.h>`. |
-| [`gfx.c`](dev/examples/gfx-c) | Усе графічныя рэжымы па чарзе. |
-| [`gfx.lua`](dev/examples/gfx-lua) | Усе графічныя рэжымы па чарзе, з Lua. |
-| [`devices.c`](dev/examples/devices-c) | Гадзіннік, геймпады, мыш, гукавы сігнал, раз'ём пашырэння: GPIO, ШІМ, I2C, SPI. |
-| [`net.c`](dev/examples/net-c) | Стан Wi-Fi, DNS, старонка па HTTP, сокет TCP уручную. |
-| [`threads.c`](dev/examples/threads-c) | Тры патокі лічаць кожны ў сваім тэмпе, пакуль main чакае клавішу. |
-| [`music.c`](dev/examples/music-c) | MP3, FLAC, WAV або MOD у фоне, эфект паверх. |
-| [`demos/fire.c`](dev/examples/demos-fire-c) | Агонь з дэмасцэны, 320x240 у 256 колерах. |
-| [`demos/plasma.c`](dev/examples/demos-plasma-c) | Складзеныя сінусоіды з кручэннем палітры. |
-| [`demos/stars.c`](dev/examples/demos-stars-c) | Палёт скрозь 900 зорак пры 640x480. |
-| [`demos/rotozoom.c`](dev/examples/demos-rotozoom-c) | Выява круціцца і маштабуецца, і ідзе рабізнай, як вада. |
-| [`demos/mode7.c`](dev/examples/demos-mode7-c) | Падлога ў перспектыве, якая круціцца. |
-| [`demos/road.c`](dev/examples/demos-road-c) | Гоначная дарога з паваротамі і палосамі. |
-| [`games/tetris.c`](dev/examples/games-tetris-c) | Падаючыя блокі ў тэкставым рэжыме, з узроўнямі і гукам. |
-| [`games/snake.c`](dev/examples/games-snake-c) | Змейка расце на яблыках і паскараецца. |
-| [`games/breakout.c`](dev/examples/games-breakout-c) | Ракетка, мяч і каляровыя цагліны пры 320x240 на двух буферах. |
-| [`lua/life.lua`](dev/examples/lua-life-lua) | «Жыццё» Конуэя. |
-| [`utils/hexdump.c`](dev/examples/utils-hexdump-c) | Файл у hex, па экране за раз. |
-| [`bbcbasic/mandel.bas`](dev/examples/bbcbasic-mandel-bas) | Мноства Мандэльброта на BBC BASIC. |
+| [`hello.c`](examples/hello-c) | Бібліятэка C і Lua: printf, UTF-8, 64-бітныя лікі, файлы, гадзіннік. |
+| [`fkdemo.c`](examples/fkdemo-c) | Тэкставы экран і клавішы `<fk.h>`. |
+| [`gfx.c`](examples/gfx-c) | Усе графічныя рэжымы па чарзе. |
+| [`gfx.lua`](examples/gfx-lua) | Усе графічныя рэжымы па чарзе, з Lua. |
+| [`devices.c`](examples/devices-c) | Гадзіннік, геймпады, мыш, гукавы сігнал, раз'ём пашырэння: GPIO, ШІМ, I2C, SPI. |
+| [`net.c`](examples/net-c) | Стан Wi-Fi, DNS, старонка па HTTP, сокет TCP уручную. |
+| [`threads.c`](examples/threads-c) | Тры патокі лічаць кожны ў сваім тэмпе, пакуль main чакае клавішу. |
+| [`music.c`](examples/music-c) | MP3, FLAC, WAV або MOD у фоне, эфект паверх. |
+| [`demos/fire.c`](examples/demos-fire-c) | Агонь з дэмасцэны, 320x240 у 256 колерах. |
+| [`demos/plasma.c`](examples/demos-plasma-c) | Складзеныя сінусоіды з кручэннем палітры. |
+| [`demos/stars.c`](examples/demos-stars-c) | Палёт скрозь 900 зорак пры 640x480. |
+| [`demos/rotozoom.c`](examples/demos-rotozoom-c) | Выява круціцца і маштабуецца, і ідзе рабізнай, як вада. |
+| [`demos/mode7.c`](examples/demos-mode7-c) | Падлога ў перспектыве, якая круціцца. |
+| [`demos/road.c`](examples/demos-road-c) | Гоначная дарога з паваротамі і палосамі. |
+| [`games/tetris.c`](examples/games-tetris-c) | Падаючыя блокі ў тэкставым рэжыме, з узроўнямі і гукам. |
+| [`games/snake.c`](examples/games-snake-c) | Змейка расце на яблыках і паскараецца. |
+| [`games/breakout.c`](examples/games-breakout-c) | Ракетка, мяч і каляровыя цагліны пры 320x240 на двух буферах. |
+| [`lua/life.lua`](examples/lua-life-lua) | «Жыццё» Конуэя. |
+| [`utils/hexdump.c`](examples/utils-hexdump-c) | Файл у hex, па экране за раз. |
+| [`bbcbasic/mandel.bas`](examples/bbcbasic-mandel-bas) | Мноства Мандэльброта на BBC BASIC. |
 
 Усё тут працуе на плаце як ёсць: Enter на файле ў менеджары,
 `run FILE [args]` у камандным радку або Ctrl+F9 у IDE. Зыходнікі C
@@ -42,7 +42,7 @@ source: 1c8742787f4c
 `js/`, `lisp/`, `pascal/` (`graph.pas`: BGI), `forth/`, `wren/`, `perl/`
 (`modules.pl`: уласныя модулі Perl), `tcl/`, `berry/`, `scheme/`, `asm/`,
 `java/` (`Stars`, `Bench`, `Oops`; іх класы робяцца на ПК скрыптам
-`java/build.sh`) ([мовы](dev/languages)).
+`java/build.sh`) ([мовы](languages)).
 
 ## Гульні (`/frankdev/games`)
 

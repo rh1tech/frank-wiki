@@ -1,7 +1,6 @@
 ---
 title: Loslegen
 description: Was Sie brauchen, und die erste Firmware auf einer neuen Platine.
-weight: 1
 ---
 
 FRANK ist eine Familie quelloffener Platinen rund um den Raspberry Pi RP2350, auf denen Emulatoren von Spielkonsolen und Heimcomputern, native Spieleportierungen und FRANK OS laufen. Die Platinen und ihre Anleitungen stehen auf [frank2350.com](https://frank2350.com/de-de/hardware), die Firmware im [Katalog](https://frank2350.com/de-de/content/fw_consoles).

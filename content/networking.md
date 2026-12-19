@@ -1,7 +1,8 @@
 ---
 title: WiFi and networking
 description: The ESP-01 with frank-netcard, the RM2 radio on FRANK Next, and the firmware that go online.
-weight: 8
+section: using
+weight: 3
 ---
 
 ## ESP-01
@@ -15,4 +16,4 @@ FRANK Next has a Raspberry Pi **RM2** module (CYW43439: WiFi 4 and Bluetooth 5.2
 ## Online firmware
 
 - [frank-manul](https://github.com/rh1tech/frank-manul): a text web browser, HTTP and HTTPS over the ESP-01.
-- [frank-dev](dev): its network API (`fk.net` in Lua) for DNS, HTTP and sockets; `weather.lua` fetches the weather over HTTPS.
+- [frank-dev](frank-dev): its network API (`fk.net` in Lua) for DNS, HTTP and sockets; `weather.lua` fetches the weather over HTTPS.

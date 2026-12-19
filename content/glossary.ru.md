@@ -1,7 +1,6 @@
 ---
 title: Словарь
 description: RP2350, PSRAM, HSTX, PIO, BOOTSEL, UF2 и другие слова FRANK.
-weight: 10
 ---
 
 | Слово | Что значит |

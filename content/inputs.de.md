@@ -1,7 +1,6 @@
 ---
 title: Tastaturen, Mäuse und Gamepads
 description: USB über den Hub, PS/2, NES-Pads an DB9, Xbox-Pads und die Belegung eines unbekannten Pads.
-weight: 6
 ---
 
 ## USB

@@ -1,7 +1,8 @@
 ---
 title: Keyboards, mice and gamepads
 description: USB through the hub, PS/2, NES pads on DB9, Xbox pads, and mapping an unknown pad.
-weight: 6
+section: using
+weight: 1
 ---
 
 ## USB

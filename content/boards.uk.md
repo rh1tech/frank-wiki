@@ -1,7 +1,6 @@
 ---
 title: Плати
 description: Який FRANK зібрати і що означають коди плат в іменах прошивок.
-weight: 2
 ---
 
 Актуальні плати з посібниками, гербер-файлами, BOM і схемами — на [frank2350.com/uk-ua/hardware](https://frank2350.com/uk-ua/hardware).

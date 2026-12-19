@@ -1,7 +1,6 @@
 ---
 title: Eine Platine bauen
 description: Die Platinen bestellen, von Hand löten oder bestücken lassen, und das erste Einschalten.
-weight: 3
 ---
 
 Die Seite jeder Platine auf [frank2350.com](https://frank2350.com/de-de/hardware) hat ihre Gerber-Dateien, die Stückliste, die Schaltpläne und einen Bestückungsplan. Diese Seite sagt, was sie gemeinsam haben.

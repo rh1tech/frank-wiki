@@ -1,7 +1,6 @@
 ---
 title: Glossar
 description: RP2350, PSRAM, HSTX, PIO, BOOTSEL, UF2 und die anderen Wörter von FRANK.
-weight: 10
 ---
 
 | Wort | Bedeutung |

@@ -1,7 +1,7 @@
 ---
 title: frank-dev
 description: Робоче місце програміста просто на платі: файловий менеджер, IDE, компілятори C, Lua та інші мови, і API <fk.h>.
-source: 6d084e6abfe8
+source: e609eacaf8d3
 ---
 
 Робоче місце програміста для плат FRANK на RP2350. Воно запускається у
@@ -24,7 +24,7 @@ Berry, Scheme, Java, асемблер) і єдиним API до всієї пл�
   uLisp, Turbo Pascal (p2c і TinyCC; демо Borland працюють), pForth, Wren,
   Perl 5, Tcl, Berry, Scheme, Java (miniJVM; javac на ПК) і асемблер Thumb,
   кожна з API плати, своїм запрошенням і своїми помилками в IDE
-  ([мови](dev/languages))
+  ([мови](languages))
 - `gcc @doom.gcc`: зібрати DOOM (89 файлів) або Prince of Persia просто на платі
   оптимізувальним компілятором і грати в них
 - запускати програми, зібрані на ПК (`tools/fkcc`), на повній швидкості
@@ -53,12 +53,12 @@ Berry, Scheme, Java, асемблер) і єдиним API до всієї пл�
 
 | | |
 |---|---|
-| [Робота з frank-dev](dev/usage) | менеджер, оболонка, IDE, проєкти, Lua, мережа, програми PicoMite, налаштування, клавіші |
-| [Як писати програми](dev/programming) | TinyCC і gcc на платі, програми, зібрані на ПК, бібліотека C, обмеження |
-| [API: <fk.h>](dev/api) | `<fk.h>` повністю, для C і для Lua |
-| [Мови](dev/languages) | мови на картці: BBC BASIC, Python, JavaScript, Lisp, Pascal, Forth, Wren, Perl, Tcl, Berry, Scheme, Java, асемблер; як додати свою |
-| [Консоль розробки](dev/console) | консоль розробки та інструменти стенда |
-| [Приклади](dev/examples) | ігри (від Tetris до DOOM), демо, скрипти Lua, утиліти |
+| [Робота з frank-dev](using-frank-dev) | менеджер, оболонка, IDE, проєкти, Lua, мережа, програми PicoMite, налаштування, клавіші |
+| [Як писати програми](writing-programs) | TinyCC і gcc на платі, програми, зібрані на ПК, бібліотека C, обмеження |
+| [API: <fk.h>](fk-api) | `<fk.h>` повністю, для C і для Lua |
+| [Мови](languages) | мови на картці: BBC BASIC, Python, JavaScript, Lisp, Pascal, Forth, Wren, Perl, Tcl, Berry, Scheme, Java, асемблер; як додати свою |
+| [Консоль розробки](dev-console) | консоль розробки та інструменти стенда |
+| [Приклади](examples) | ігри (від Tetris до DOOM), демо, скрипти Lua, утиліти |
 
 ## Плати
 
@@ -167,7 +167,7 @@ USB-консоль збірки для розробки говорить про�
 перезавантажує в BOOTSEL (ним користується `flash.sh`), `~C name args~` виконує
 команду: `screen` виводить текстовий екран, `key` і `type` керують клавіатурою,
 `put` і `get` передають файли, `prog` показує запущену програму для налагоджувача
-([консоль розробки](dev/console)). `tools/ui.py` керує менеджером і IDE
+([консоль розробки](dev-console)). `tools/ui.py` керує менеджером і IDE
 за сценарієм і знімає кадри HDMI.
 
 `./build.sh HOST` збирає менеджер, IDE і Lua для комп'ютера (SDL2, каталог

@@ -1,6 +1,6 @@
 ---
 title: Мовы
-source: 3bbcda1e4220
+source: 634cc54e3e6a
 ---
 
 Акрамя C (TinyCC, gcc 2.95, `tools/fkcc`) і Lua, убудаваных у прашыўку,
@@ -44,7 +44,7 @@ frank-dev запускае мовы, інтэрпрэтатары якіх — �
 
 ## API платы
 
-Кожная мова дабіраецца да `<fk.h>` ([API](dev/api)): тэкставы экран, графіка,
+Кожная мова дабіраецца да `<fk.h>` ([API](fk-api)): тэкставы экран, графіка,
 клавішы, мыш і геймпады, гук, сетка, гадзіннік, раз'ём пашырэння. Узор —
 табліца `fk` у Lua; `lang/common/fkapi.py` робіць простую частку кожнай прывязкі
 з самога `fk.h`, так што яны ідуць за API, калі ён расце.
@@ -77,7 +77,7 @@ BBC BASIC Р. Т. Расэла (інтэрпрэтатар BBCSDL, з выліч
 `MODE 0`..`15` — рэжымы BBC Micro і BBC BASIC for Windows на выяве 640x480
 (старыя — у сваіх памерах, у рамцы); `MODE 16` — 640x480 у 16 колерах, `17` —
 у 256, `18` — 320x240 у 256, `19` — 320x240 у 16 з буйным тэкстам, `20` —
-640x240 у 256. `SYS "name", args TO r%` выклікае любую функцыю [API](dev/api)
+640x240 у 256. `SYS "name", args TO r%` выклікае любую функцыю [API](fk-api)
 або бібліятэкі C па імені. Escape спыняе праграму з памылкай 17 BBC
 BASIC. Рэкурсія сягае прыкладна 600 узроўняў (стэк 512 КБ у PSRAM); далей
 — «Recursion too deep», а не збой. `SOUND` і `ENVELOPE` — як у BBC Micro
@@ -166,7 +166,7 @@ pForth Філа Бёрка, ANS Forth з float, лакальнымі зменн�
 Wren 0.4 Роберта Ністрама з модулямі `meta` і `random`; `import "x"` чытае
 `x.wren` з каталога скрыпта або `/frankdev/lang/wren`. `import "fk" for Fk,
 Gfx, Text, Audio, Music, Sound, Net, Rtc, Gpio...`: статычныя метады,
-названыя як у [API](dev/api) (`Gfx.line`, `Text.put`, `Fk.beep`,
+названыя як у [API](fk-api) (`Gfx.line`, `Text.put`, `Fk.beep`,
 `Fk.time_us`), `Fk.key()` як `[code, char, mods, hid]` або `null`, канстанты
 як `Fk.KEY_UP` і падобныя. Запрашэнне прымае радкі, пакуль не закрыюцца
 фігурныя дужкі.
@@ -202,7 +202,7 @@ Perl 5.40 як miniperl: мова цалкам (рэгулярныя выраз�
 
 API платы — пакет `FK`, даступны з самага пачатку; `use FK` дадае
 канстанты:
-- функцыі, названыя як у [API](dev/api): `FK::Gfx::line`, `FK::Text::puts`,
+- функцыі, названыя як у [API](fk-api): `FK::Gfx::line`, `FK::Text::puts`,
   `FK::beep`, `FK::time_us`;
 - `FK::key()` як `(code, mods, hid)` або пусты спіс;
 - канстанты накшталт `FK::KEY_UP`.
@@ -262,7 +262,7 @@ miniJVM ад Gust: Java 8 (класы, абагульненні, лямбды, �
 `build-lang/minijvm_rt.jar` (`examples/java/build.sh`), затым `.class` на карту.
 `java Hello.class`, Enter або Ctrl+F9 на `Hello.java` запускае клас побач з
 ім; `java app.jar Main` — jar. API платы — пакет `fk` (`import fk.Gfx;`):
-статычныя метады, названыя як у [API](dev/api) (`Gfx.line`, `Text.puts`,
+статычныя метады, названыя як у [API](fk-api) (`Gfx.line`, `Text.puts`,
 `Fk.beep`, `Fk.time_us`; `Text.gotoXY` і `Gfx.doubleBuffer`, бо `goto` і
 `double` — словы Java), `Fk.key()` як `int[] {code, mods, hid}` або `null`,
 канстанты як `Fk.KEY_UP`. Выключэнне, якое ніхто не перахапіў, трапляе ў

@@ -1,6 +1,7 @@
 ---
 title: Building a board
 description: Ordering the PCBs, soldering by hand or having it assembled, and the first power-up.
+section: start
 weight: 3
 ---
 

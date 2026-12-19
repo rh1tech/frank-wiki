@@ -1,6 +1,6 @@
 ---
 title: Кансоль распрацоўкі і інструменты стэнда
-source: 2a86b3434c6e
+source: 9e6a2055dd2a
 ---
 
 У зборцы для распрацоўкі (`./build.sh M2`) порт USB платы служыць
@@ -46,7 +46,7 @@ source: 2a86b3434c6e
 | `tools/uploaddir.py DIR /PATH PORT [--skip NAME]` | дрэва каталогаў на карту |
 | `tools/download.py /PATH FILE PORT` | файл з карты |
 | `tools/card.sh [PORT]` | файлы карты (`tools/sdcard.sh` збірае іх у `sdcard/`) на карту |
-| `tools/fkcc` | сабраць праграму на ПК ([як пісаць праграмы](dev/programming)) |
+| `tools/fkcc` | сабраць праграму на ПК ([як пісаць праграмы](writing-programs)) |
 | `tools/gcc295/build.sh` | сабраць `cc1.elf`, кампілятар gcc 2.95.3 для карты |
 | `tools/gcc295/parser.sh` | нанова згенераваць парсер C gcc з `c-parse.in` (bison 1.875, у кантэйнеры) |
 | `tests/fkas/compare.sh FKAS FILE.s...` | fkas супраць GNU as на асэмблеры gcc 2.95 |

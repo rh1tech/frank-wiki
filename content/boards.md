@@ -1,6 +1,7 @@
 ---
 title: Boards
 description: Which FRANK to build, and the board codes in firmware file names.
+section: start
 weight: 2
 ---
 

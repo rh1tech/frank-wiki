@@ -1,7 +1,8 @@
 ---
 title: Video and sound
 description: HDMI, DVI, VGA and composite TV, and where the sound goes.
-weight: 7
+section: using
+weight: 2
 ---
 
 ## Video

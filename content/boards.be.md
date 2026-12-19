@@ -1,7 +1,6 @@
 ---
 title: Платы
 description: Які FRANK сабраць і што азначаюць коды плат у імёнах прашывак.
-weight: 2
 ---
 
 Актуальныя платы з дапаможнікамі, гербер-файламі, BOM і схемамі — на [frank2350.com/be-by/hardware](https://frank2350.com/be-by/hardware).

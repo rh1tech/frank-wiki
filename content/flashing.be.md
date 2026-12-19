@@ -1,7 +1,6 @@
 ---
 title: Прашыўка
 description: Файлы UF2, BOOTSEL, picotool і загрузчык Kickstart.
-weight: 4
 ---
 
 Прашыўка FRANK — гэта файл `.uf2`. Запісаць яго на плату можна трыма спосабамі.

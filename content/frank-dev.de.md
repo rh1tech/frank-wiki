@@ -1,7 +1,7 @@
 ---
 title: frank-dev
 description: Ein Programmierarbeitsplatz direkt auf der Platine: Dateimanager, IDE, C-Compiler, Lua und weitere Sprachen, und die API <fk.h>.
-source: 6d084e6abfe8
+source: e609eacaf8d3
 ---
 
 Ein Programmierarbeitsplatz für die FRANK-Platinen mit RP2350. Er startet in
@@ -24,7 +24,7 @@ Was er kann, von der Karte:
   (JavaScript), uLisp, Turbo Pascal (p2c und TinyCC; die Borland-Demos laufen),
   pForth, Wren, Perl 5, Tcl, Berry, Scheme, Java (miniJVM; javac auf dem PC) und
   Thumb-Assembler, jede mit der API der Platine, ihrer eigenen Eingabeaufforderung
-  und ihren eigenen Fehlern in der IDE ([Sprachen](dev/languages))
+  und ihren eigenen Fehlern in der IDE ([Sprachen](languages))
 - `gcc @doom.gcc`: DOOM (89 Dateien) oder Prince of Persia direkt auf der Platine
   mit einem optimierenden Compiler bauen und spielen
 - auf dem PC gebaute Programme (`tools/fkcc`) mit voller Geschwindigkeit ausführen
@@ -53,12 +53,12 @@ Was er kann, von der Karte:
 
 | | |
 |---|---|
-| [frank-dev benutzen](dev/usage) | Dateimanager, Shell, IDE, Projekte, Lua, Netzwerk, PicoMite-Programme, Einstellungen, Tasten |
-| [Programme schreiben](dev/programming) | TinyCC und gcc auf der Platine, auf dem PC gebaute Programme, die C-Bibliothek, Grenzen |
-| [API: <fk.h>](dev/api) | `<fk.h>` vollständig, für C und für Lua |
-| [Sprachen](dev/languages) | die Sprachen auf der Karte: BBC BASIC, Python, JavaScript, Lisp, Pascal, Forth, Wren, Perl, Tcl, Berry, Scheme, Java, Assembler; eine eigene hinzufügen |
-| [Entwicklungskonsole](dev/console) | die Entwicklungskonsole und die Werkzeuge des Prüfstands |
-| [Beispiele](dev/examples) | Spiele (von Tetris bis DOOM), Demos, Lua-Skripte, Werkzeuge |
+| [frank-dev benutzen](using-frank-dev) | Dateimanager, Shell, IDE, Projekte, Lua, Netzwerk, PicoMite-Programme, Einstellungen, Tasten |
+| [Programme schreiben](writing-programs) | TinyCC und gcc auf der Platine, auf dem PC gebaute Programme, die C-Bibliothek, Grenzen |
+| [API: <fk.h>](fk-api) | `<fk.h>` vollständig, für C und für Lua |
+| [Sprachen](languages) | die Sprachen auf der Karte: BBC BASIC, Python, JavaScript, Lisp, Pascal, Forth, Wren, Perl, Tcl, Berry, Scheme, Java, Assembler; eine eigene hinzufügen |
+| [Entwicklungskonsole](dev-console) | die Entwicklungskonsole und die Werkzeuge des Prüfstands |
+| [Beispiele](examples) | Spiele (von Tetris bis DOOM), Demos, Lua-Skripte, Werkzeuge |
 
 ## Platinen
 
@@ -172,7 +172,7 @@ Die USB-Konsole der Entwicklungsvariante spricht das Protokoll von frank-sdk:
 `~BOOT~` startet in BOOTSEL neu (das nutzt `flash.sh`), `~C name args~` führt
 einen Befehl aus: `screen` gibt den Textbildschirm aus, `key` und `type` bedienen
 die Tastatur, `put` und `get` übertragen Dateien, `prog` zeigt das laufende
-Programm für einen Debugger ([Entwicklungskonsole](dev/console)). `tools/ui.py`
+Programm für einen Debugger ([Entwicklungskonsole](dev-console)). `tools/ui.py`
 steuert Dateimanager und IDE nach Skript und nimmt HDMI-Bilder auf.
 
 `./build.sh HOST` baut Dateimanager, IDE und Lua für den Rechner (SDL2, ein

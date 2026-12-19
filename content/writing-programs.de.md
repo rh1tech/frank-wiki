@@ -1,10 +1,10 @@
 ---
 title: Programme schreiben
-source: d33fec4d6098
+source: dd2f6fe8ec10
 ---
 
 Ein Programm ist C (oder Lua), das die C-Bibliothek und `<fk.h>` benutzt
-([API](dev/api)). Weitere Sprachen laufen von der Karte ([Sprachen](dev/languages));
+([API](fk-api)). Weitere Sprachen laufen von der Karte ([Sprachen](languages));
 ihre Interpreter sind ebensolche Programme, gebaut mit `tools/fkcc`. Ein
 Programm lässt sich auf drei Arten bauen, und die Programme sind austauschbar:
 
@@ -45,7 +45,7 @@ TinyCC 0.9.27 mit einem Thumb-2-Codegenerator, in der Firmware.
 - `tcc -c x.c` ergibt ein Objekt, `tcc -o x.elf a.c b.c` ein Programm zum
   späteren Starten (`run x.elf`), `tcc -E x.c` den Quelltext nach dem Präprozessor.
 - Ein Projekt, `x.rsp`: Quelltexte und Optionen, zusammen kompiliert
-  ([frank-dev benutzen](dev/usage#projekte)).
+  ([frank-dev benutzen](using-frank-dev#projekte)).
 
 C99 und ein Teil von C11; float rechnet die FPU. Der Code ist nicht optimiert,
 eine heiße Schleife baut man daher besser mit gcc.
@@ -125,12 +125,12 @@ Assembler (`.S`) geht. `examples/doom/build.sh` und `examples/prince/build.sh`
 sind vollständige Portierungen, die so gebaut werden.
 
 `uf2 game.elf` macht auf der Platine aus so einem Programm (oder jedem anderen)
-eine eigene Firmware ([frank-dev benutzen](dev/usage#ein-programm-als-firmware)).
+eine eigene Firmware ([frank-dev benutzen](using-frank-dev#ein-programm-als-firmware)).
 
 ## PicoMite-Programme
 
 Ein für den Lader von PicoMite V8 gebautes Programm (`RUN "name.app"`) läuft
-auch hier ([frank-dev benutzen](dev/usage#picomite-programme-app)).
+auch hier ([frank-dev benutzen](using-frank-dev#picomite-programme-app)).
 `third_party/picomite/tools/sdk` ist das SDK von PicoMite (MIT): newlib, `crt0`,
 ein Linkerskript und `mkimage.py`, das aus einem an 0x11000000 gebundenen ELF mit
 seinen Relokationen ein `.app` macht.
@@ -180,6 +180,6 @@ Firmware gebunden und sieht `<fk.h>`.
 
 `printf` auf den Bildschirm ist das erste Werkzeug. Für ein Programm, das
 abstürzt oder hängt, nennt der Befehl `prog` der Entwicklungskonsole
-([Konsole](dev/console)) die Adresse, an die sein Code geladen ist; damit können
+([Konsole](dev-console)) die Adresse, an die sein Code geladen ist; damit können
 ein SWD-Probe und gdb (`add-symbol-file prog.elf -s .text ADDR`) Haltepunkte
 setzen und seinen Stack lesen. Ein `.elf` von `fkcc` behält seine Symbole.

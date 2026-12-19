@@ -1,6 +1,7 @@
 ---
 title: Getting started
 description: What you need, and the first firmware on a new board.
+section: start
 weight: 1
 ---
 

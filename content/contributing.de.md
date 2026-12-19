@@ -1,7 +1,6 @@
 ---
 title: Mitmachen
 description: Jede Seite hat einen Bearbeiten-Link — korrigieren Sie sie auf GitHub.
-weight: 11
 ---
 
 Dieses Wiki ist ein [GitHub-Repository](https://github.com/rh1tech/frank-wiki) aus Markdown-Dateien, angezeigt auf [frank2350.com/wiki](https://frank2350.com/de-de/wiki). Jeder kann es verbessern.
@@ -20,9 +19,12 @@ Legen Sie eine Markdown-Datei unter `content/` an, mit einem Kopf wie:
 ---
 title: Meine Seite
 description: Eine Zeile für die Startseite des Wikis.
+section: using
 weight: 10
 ---
 ```
+
+`section` ordnet die Seite einem Bereich des Wikis zu: `start` (Grundlagen), `using` (eine Platine benutzen), `programming` (Programmieren), `firmware` (Firmware-Entwicklung) oder `reference` (Nachschlagen); `weight` ist ihr Platz darin.
 
 Übersetzungen liegen neben der englischen Seite: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
 

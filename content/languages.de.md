@@ -1,6 +1,6 @@
 ---
 title: Sprachen
-source: 3bbcda1e4220
+source: 634cc54e3e6a
 ---
 
 Neben C (TinyCC, gcc 2.95, `tools/fkcc`) und Lua, die in die Firmware eingebaut
@@ -44,7 +44,7 @@ sie hoch); `tools/langs.sh` baut nur die Interpreter.
 
 ## Die API der Platine
 
-Jede Sprache erreicht `<fk.h>` ([API](dev/api)): Textbildschirm, Grafik, Tasten,
+Jede Sprache erreicht `<fk.h>` ([API](fk-api)): Textbildschirm, Grafik, Tasten,
 Maus und Gamepads, Ton, Netzwerk, Uhr, Erweiterungsleiste. Das Vorbild ist die
 Tabelle `fk` in Lua; `lang/common/fkapi.py` erzeugt den einfachen Teil jeder
 Bindung aus `fk.h` selbst, sodass sie der API folgen, wenn sie wächst.
@@ -78,7 +78,7 @@ dem Ende stehen bleibt. `MODE 0`..`15` sind die Modi von BBC Micro und BBC BASIC
 for Windows auf einem Bild mit 640x480 (die alten in ihrer eigenen Größe, mit
 Rahmen); `MODE 16` ist 640x480 in 16 Farben, `17` in 256, `18` 320x240 in 256,
 `19` 320x240 in 16 mit großem Text, `20` 640x240 in 256. `SYS "name", args TO r%`
-ruft jede Funktion der [API](dev/api) oder der C-Bibliothek über den Namen auf.
+ruft jede Funktion der [API](fk-api) oder der C-Bibliothek über den Namen auf.
 Escape hält das Programm mit dem BBC-BASIC-Fehler 17 an. Rekursion reicht etwa
 600 Ebenen tief (ein 512-KB-Stack im PSRAM); darüber hinaus heißt es „Recursion
 too deep“, kein Absturz. `SOUND` und `ENVELOPE` sind die des BBC Micro
@@ -170,7 +170,7 @@ und hinterlassen das Ergebnis, `FK: fk_beep BEEP` macht eine Konstante,
 Wren 0.4 von Robert Nystrom mit den Modulen `meta` und `random`; `import "x"`
 liest `x.wren` aus dem Verzeichnis des Skripts oder `/frankdev/lang/wren`.
 `import "fk" for Fk, Gfx, Text, Audio, Music, Sound, Net, Rtc, Gpio...`:
-statische Methoden, benannt wie in der [API](dev/api) (`Gfx.line`, `Text.put`,
+statische Methoden, benannt wie in der [API](fk-api) (`Gfx.line`, `Text.put`,
 `Fk.beep`, `Fk.time_us`), `Fk.key()` als `[code, char, mods, hid]` oder `null`,
 Konstanten wie `Fk.KEY_UP` und ähnliche. Die Eingabeaufforderung nimmt Zeilen,
 bis die geschweiften Klammern geschlossen sind.
@@ -206,7 +206,7 @@ Backticks nicht (`$?` ist -1). Dateien, `%ENV` (für die Dauer des Laufs), `stat
 
 Die API der Platine ist das Paket `FK`, von Anfang an da; `use FK` fügt die
 Konstanten hinzu:
-- Funktionen, benannt wie in der [API](dev/api): `FK::Gfx::line`, `FK::Text::puts`,
+- Funktionen, benannt wie in der [API](fk-api): `FK::Gfx::line`, `FK::Text::puts`,
   `FK::beep`, `FK::time_us`;
 - `FK::key()` als `(code, mods, hid)` oder eine leere Liste;
 - Konstanten wie `FK::KEY_UP`.
@@ -267,7 +267,7 @@ interpretiert. Die Platine kompiliert kein Java: `javac --release 8` auf dem PC
 gegen `build-lang/minijvm_rt.jar` (`examples/java/build.sh`), dann das `.class`
 auf die Karte. `java Hello.class`, Enter oder Strg+F9 auf `Hello.java` startet die
 Klasse daneben; `java app.jar Main` ein Jar. Die API der Platine ist das Paket
-`fk` (`import fk.Gfx;`): statische Methoden, benannt wie in der [API](dev/api)
+`fk` (`import fk.Gfx;`): statische Methoden, benannt wie in der [API](fk-api)
 (`Gfx.line`, `Text.puts`, `Fk.beep`, `Fk.time_us`; `Text.gotoXY` und
 `Gfx.doubleBuffer`, weil `goto` und `double` Java-Wörter sind), `Fk.key()` als
 `int[] {code, mods, hid}` oder `null`, Konstanten wie `Fk.KEY_UP`. Eine Ausnahme,

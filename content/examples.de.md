@@ -1,32 +1,32 @@
 ---
 title: Beispiele
-source: 1c8742787f4c
+source: 513e747955d6
 ---
 
 Programme zum Lesen und zum Ausführen auf der Platine, jedes mit seinem ganzen Quelltext.
 
 | Programm | Was es zeigt |
 |---|---|
-| [`hello.c`](dev/examples/hello-c) | Die C-Bibliothek und Lua: printf, UTF-8, 64-Bit-Zahlen, Dateien, die Uhr. |
-| [`fkdemo.c`](dev/examples/fkdemo-c) | Der Textbildschirm und die Tasten von `<fk.h>`. |
-| [`gfx.c`](dev/examples/gfx-c) | Alle Grafikmodi nacheinander. |
-| [`gfx.lua`](dev/examples/gfx-lua) | Alle Grafikmodi nacheinander, aus Lua. |
-| [`devices.c`](dev/examples/devices-c) | Uhr, Gamepads, Maus, Piepser, die Erweiterungsleiste: GPIO, PWM, I2C, SPI. |
-| [`net.c`](dev/examples/net-c) | Wi-Fi-Status, DNS, eine Seite über HTTP, ein TCP-Socket von Hand. |
-| [`threads.c`](dev/examples/threads-c) | Drei Threads zählen jeder in seinem Tempo, während main auf eine Taste wartet. |
-| [`music.c`](dev/examples/music-c) | MP3, FLAC, WAV oder MOD im Hintergrund, ein Effekt darüber. |
-| [`demos/fire.c`](dev/examples/demos-fire-c) | Ein Feuer aus der Demoszene, 320x240 in 256 Farben. |
-| [`demos/plasma.c`](dev/examples/demos-plasma-c) | Überlagerte Sinuswellen mit Palettenrotation. |
-| [`demos/stars.c`](dev/examples/demos-stars-c) | Flug durch 900 Sterne bei 640x480. |
-| [`demos/rotozoom.c`](dev/examples/demos-rotozoom-c) | Ein Bild dreht und skaliert sich und kräuselt sich wie Wasser. |
-| [`demos/mode7.c`](dev/examples/demos-mode7-c) | Ein perspektivischer Boden, der sich dreht. |
-| [`demos/road.c`](dev/examples/demos-road-c) | Eine Rennstrecke mit Kurven und Streifen. |
-| [`games/tetris.c`](dev/examples/games-tetris-c) | Fallende Blöcke im Textmodus, mit Levels und Ton. |
-| [`games/snake.c`](dev/examples/games-snake-c) | Eine Schlange wächst an Äpfeln und wird schneller. |
-| [`games/breakout.c`](dev/examples/games-breakout-c) | Schläger, Ball und farbige Steine bei 320x240 mit zwei Puffern. |
-| [`lua/life.lua`](dev/examples/lua-life-lua) | Conways Spiel des Lebens. |
-| [`utils/hexdump.c`](dev/examples/utils-hexdump-c) | Eine Datei in Hex, bildschirmweise. |
-| [`bbcbasic/mandel.bas`](dev/examples/bbcbasic-mandel-bas) | Die Mandelbrot-Menge in BBC BASIC. |
+| [`hello.c`](examples/hello-c) | Die C-Bibliothek und Lua: printf, UTF-8, 64-Bit-Zahlen, Dateien, die Uhr. |
+| [`fkdemo.c`](examples/fkdemo-c) | Der Textbildschirm und die Tasten von `<fk.h>`. |
+| [`gfx.c`](examples/gfx-c) | Alle Grafikmodi nacheinander. |
+| [`gfx.lua`](examples/gfx-lua) | Alle Grafikmodi nacheinander, aus Lua. |
+| [`devices.c`](examples/devices-c) | Uhr, Gamepads, Maus, Piepser, die Erweiterungsleiste: GPIO, PWM, I2C, SPI. |
+| [`net.c`](examples/net-c) | Wi-Fi-Status, DNS, eine Seite über HTTP, ein TCP-Socket von Hand. |
+| [`threads.c`](examples/threads-c) | Drei Threads zählen jeder in seinem Tempo, während main auf eine Taste wartet. |
+| [`music.c`](examples/music-c) | MP3, FLAC, WAV oder MOD im Hintergrund, ein Effekt darüber. |
+| [`demos/fire.c`](examples/demos-fire-c) | Ein Feuer aus der Demoszene, 320x240 in 256 Farben. |
+| [`demos/plasma.c`](examples/demos-plasma-c) | Überlagerte Sinuswellen mit Palettenrotation. |
+| [`demos/stars.c`](examples/demos-stars-c) | Flug durch 900 Sterne bei 640x480. |
+| [`demos/rotozoom.c`](examples/demos-rotozoom-c) | Ein Bild dreht und skaliert sich und kräuselt sich wie Wasser. |
+| [`demos/mode7.c`](examples/demos-mode7-c) | Ein perspektivischer Boden, der sich dreht. |
+| [`demos/road.c`](examples/demos-road-c) | Eine Rennstrecke mit Kurven und Streifen. |
+| [`games/tetris.c`](examples/games-tetris-c) | Fallende Blöcke im Textmodus, mit Levels und Ton. |
+| [`games/snake.c`](examples/games-snake-c) | Eine Schlange wächst an Äpfeln und wird schneller. |
+| [`games/breakout.c`](examples/games-breakout-c) | Schläger, Ball und farbige Steine bei 320x240 mit zwei Puffern. |
+| [`lua/life.lua`](examples/lua-life-lua) | Conways Spiel des Lebens. |
+| [`utils/hexdump.c`](examples/utils-hexdump-c) | Eine Datei in Hex, bildschirmweise. |
+| [`bbcbasic/mandel.bas`](examples/bbcbasic-mandel-bas) | Die Mandelbrot-Menge in BBC BASIC. |
 
 Alles hier läuft auf der Platine, wie es ist: Enter auf der Datei im
 Dateimanager, `run FILE [args]` in der Befehlszeile oder Strg+F9 in der IDE.
@@ -42,7 +42,7 @@ jede: `bbcbasic/` (mit `mandel`, `lines`, `sys`, `deep`, `sound`), `python/`,
 `js/`, `lisp/`, `pascal/` (`graph.pas`: BGI), `forth/`, `wren/`, `perl/`
 (`modules.pl`: eigene Perl-Module), `tcl/`, `berry/`, `scheme/`, `asm/`,
 `java/` (`Stars`, `Bench`, `Oops`; ihre Klassen entstehen auf dem PC mit
-`java/build.sh`) ([Sprachen](dev/languages)).
+`java/build.sh`) ([Sprachen](languages)).
 
 ## Spiele (`/frankdev/games`)
 

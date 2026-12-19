@@ -1,6 +1,7 @@
 ---
 title: The SD card
 description: Where each firmware looks for its ROMs, disk images and game data.
+section: start
 weight: 5
 ---
 

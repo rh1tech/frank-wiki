@@ -11,8 +11,12 @@ it is merged, `.github/workflows/publish.yml` rebuilds frank2350.com with it, in
 
 - `content/<page>.md` is a page; its translations sit next to it: `<page>.ru.md`, `<page>.de.md`,
   `<page>.uk.md`, `<page>.be.md`. `content/index.md` is the wiki's front page.
-- The header holds `title`, a one-line `description` (shown on the front page) and `weight`
-  (the order in the menu).
+- The header holds `title`, a one-line `description` (shown on the front page), `section` (the
+  wiki's section: `start`, `using`, `programming`, `firmware` or `reference`) and `weight` (the
+  order in it); translations need only `title` and `description`.
+- The pages of the SDK (rh1tech/murr) and frank-dev are written in those repositories, in
+  English; their translations are here, as `<page>.<lang>.md` with `source:` (the English they
+  were made from).
 - Link to another page by its name: `[Boards](boards)`, `[Board codes](boards#board-codes)`.
 - Notes and warnings: `> [!NOTE]` and `> [!WARNING]`, as on GitHub.
 

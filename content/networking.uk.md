@@ -1,7 +1,6 @@
 ---
 title: WiFi і мережа
 description: ESP-01 з frank-netcard, радіомодуль RM2 на FRANK Next і прошивки, що виходять у мережу.
-weight: 8
 ---
 
 ## ESP-01
@@ -15,4 +14,4 @@ weight: 8
 ## Прошивки з мережею
 
 - [frank-manul](https://github.com/rh1tech/frank-manul): текстовий веббраузер, HTTP і HTTPS через ESP-01.
-- [frank-dev](dev): мережевий API (`fk.net` у Lua) для DNS, HTTP і сокетів; `weather.lua` отримує погоду через HTTPS.
+- [frank-dev](frank-dev): мережевий API (`fk.net` у Lua) для DNS, HTTP і сокетів; `weather.lua` отримує погоду через HTTPS.

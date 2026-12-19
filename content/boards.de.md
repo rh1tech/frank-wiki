@@ -1,7 +1,6 @@
 ---
 title: Platinen
 description: Welchen FRANK bauen, und die Platinencodes in den Firmware-Dateinamen.
-weight: 2
 ---
 
 Die aktuellen Platinen mit Anleitungen, Gerber-Dateien, Stücklisten und Schaltplänen stehen auf [frank2350.com/de-de/hardware](https://frank2350.com/de-de/hardware).

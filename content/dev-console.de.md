@@ -1,6 +1,6 @@
 ---
 title: Entwicklungskonsole und Prüfstandswerkzeuge
-source: 2a86b3434c6e
+source: 9e6a2055dd2a
 ---
 
 In der Entwicklungsvariante (`./build.sh M2`) dient der USB-Port der Platine als
@@ -46,7 +46,7 @@ der USB-Port nimmt Tastaturen und Mäuse.
 | `tools/uploaddir.py DIR /PATH PORT [--skip NAME]` | einen Verzeichnisbaum auf die Karte |
 | `tools/download.py /PATH FILE PORT` | eine Datei von der Karte |
 | `tools/card.sh [PORT]` | die Kartendateien (`tools/sdcard.sh` sammelt sie in `sdcard/`) auf die Karte |
-| `tools/fkcc` | ein Programm auf dem PC bauen ([Programme schreiben](dev/programming)) |
+| `tools/fkcc` | ein Programm auf dem PC bauen ([Programme schreiben](writing-programs)) |
 | `tools/gcc295/build.sh` | `cc1.elf` bauen, den Compiler von gcc 2.95.3 für die Karte |
 | `tools/gcc295/parser.sh` | den C-Parser von gcc aus `c-parse.in` neu erzeugen (bison 1.875, in einem Container) |
 | `tests/fkas/compare.sh FKAS FILE.s...` | fkas gegen GNU as am Assembler von gcc 2.95 |

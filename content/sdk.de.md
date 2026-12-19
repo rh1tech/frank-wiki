@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk), die gemeinsame Grundlage der Firmwares für RP2040/RP2350: Platinen, Plattform, Treiber, Prüfstand.
-source: bf20b478e0c3
+source: 2b6d60d92eb4
 ---
 
 Im Baum heißt es weiterhin frank-sdk: Submodulpfad, CMake, C-API, MCP-Server
@@ -29,7 +29,7 @@ prüfen.
 | `OL` | Olimex RP2350pc (eigener RP2350B; nicht der Träger PICO-PC) | HDMI (HSTX, eigene Paarreihenfolge) | ES8311 (I2S), HDMI | USB (Hub) |
 | `AF` | Adafruit Fruit Jam (hier noch nicht in Betrieb genommen) | HDMI (HSTX) | TLV320 (I2S), HDMI | PIO-USB |
 | `GA`, `GB`, `XT` | jede Platine der Auswahl, zur Laufzeit erkannt (Images von frank-test; XT = xt8086, ohne Konsole) | wie die Firmware | wie die Firmware | wie die Firmware |
-| `M1P1`, `M2P1`, `PCP1`, `Z0P1` | dieselben Träger (Murmulator 1.x, 2.0, Olimex PICO-PC, Waveshare RP2040-PiZero) mit einem Pico mit RP2040; Inbetriebnahme läuft, hier noch nicht in Betrieb ([RP2040-Video](sdk/rp2040-video)) | HDMI, DVI (PIO); VGA (außer Z0P1); Composite (M1P1, M2P1) | in Arbeit | in Arbeit |
+| `M1P1`, `M2P1`, `PCP1`, `Z0P1` | dieselben Träger (Murmulator 1.x, 2.0, Olimex PICO-PC, Waveshare RP2040-PiZero) mit einem Pico mit RP2040; Inbetriebnahme läuft, hier noch nicht in Betrieb ([RP2040-Video](rp2040-video)) | HDMI, DVI (PIO); VGA (außer Z0P1); Composite (M1P1, M2P1) | in Arbeit | in Arbeit |
 | `HOST` | der Rechner (SDL2): `cmake -S host -DAPP_DIR=...` | ein Fenster | SDL | Tastatur, Maus |
 
 Jeder HDMI-Ausgang überträgt Ton (Dateninseln) oder arbeitet als DVI
@@ -39,7 +39,7 @@ Jeder HDMI-Ausgang überträgt Ton (Dateninseln) oder arbeitet als DVI
 Bildausgabe von pico-amiga), das den ganzen Moduskatalog, das Fenster und die
 Zeilenformate des HSTX-Treibers auf PIO-Pins ausführt, während die Firmware den
 Zeilenbauer auf dem Videokern antreibt (`frank_video_pump()`); sein SRAM wird
-mit drei Parametern eingestellt ([Bauen](sdk/building)). Jede Platine mit HDMI
+mit drei Parametern eingestellt ([Bauen](building-firmware)). Jede Platine mit HDMI
 kann `-DFRANK_HDMI_BACKEND=murm` nehmen: ein einfaches PIO-DVI aus murm386 (ohne
 Dateninseln, Präambeln und Schutzbänder) für ältere DVI-Monitore, die die beiden
 anderen verlieren; ohne HDMI-Ton. `boards/unverified/` ist für eine Platine,
@@ -50,20 +50,20 @@ entscheidet.
 kann (14 und eine Rückfallplatine), ihre vollständige Pinbelegung, ihre
 Fähigkeiten und ihre Pinsignatur, erzeugt in die C-Tabelle `frank_fleet` und Pin
 für Pin mit dem Build-Ziel abgeglichen, unter dem jede läuft
-([Platinenpark](sdk/fleet)).
+([Platinenpark](board-fleet)).
 
 Die Pins stehen nur in [`boards/*.yaml`](https://github.com/rh1tech/murr/tree/main/boards);
 `tools/gen_boards.py` prüft sie (kein Pin doppelt, jede PIO innerhalb eines
 GPIO-Fensters, beide Hälften eines Paars mit demselben Takt) und erzeugt die
-Platinen-Header, die [Pintabellen](sdk/boards) und die Daten für MCP.
+Platinen-Header, die [Pintabellen](build-targets) und die Daten für MCP.
 
 ## Benutzung
 
-- Eine neue Firmware: [neue Firmware](sdk/new-firmware)
-- Der Prüfstand: [Prüfstand](sdk/bench)
-- Bevor man irgendetwas debuggt: [Stolperfallen](sdk/gotchas)
-- Bibliotheken und Build-Optionen: [Bauen](sdk/building)
-- Woher jede Datei stammt: [Herkunft](sdk/provenance)
+- Eine neue Firmware: [neue Firmware](new-firmware)
+- Der Prüfstand: [Prüfstand](bench)
+- Bevor man irgendetwas debuggt: [Stolperfallen](gotchas)
+- Bibliotheken und Build-Optionen: [Bauen](building-firmware)
+- Woher jede Datei stammt: [Herkunft](provenance)
 - Die ganze Dokumentation: [unten](#dokumentation)
 
 ## MCP
@@ -126,7 +126,7 @@ MURR
   Treiber, die Beispiele und die MCP-Server; zusammengetragen aus den
   FRANK-Firmwares (frank-dos, frank-ecat, frank-quake2, frank-diablo,
   frank-blood, frank-duke3d, frank-war2, frank-test und weiteren). Woher jede
-  Datei stammt, steht in der [Herkunft](sdk/provenance).
+  Datei stammt, steht in der [Herkunft](provenance).
 
 ## Lizenz
 
@@ -136,15 +136,15 @@ MIT, siehe [LICENSE](https://github.com/rh1tech/murr/blob/main/LICENSE). Fremdco
 
 | Seite | Was |
 |---|---|
-| [Neue Firmware](sdk/new-firmware) | eine neue Firmware aus der Vorlage, der Aufbau von `main()` |
-| [Bauen](sdk/building) | Bibliotheken, Build-Optionen, der Build für den Rechner |
-| [Prüfstand](sdk/bench) | Flashen, Konsole, Bild und Ton prüfen, Wiederherstellung |
-| [Build-Ziele](sdk/boards) | eine Seite je Ziel: Pins, Takt, Konsole, PIO-Plan (erzeugt) |
-| [Platinenpark](sdk/fleet) | die Laufzeitbeschreibungen der Platinen von frank-test und das Ziel, unter dem jede läuft (erzeugt) |
-| [Stolperfallen](sdk/gotchas) | Lektionen des Platinenparks: Symptom, Ursache, Lösung |
-| [Herkunft](sdk/provenance) | woher jede Datei stammt, was zusammengeführt wurde, was auf Hardware geprüft ist |
+| [Neue Firmware](new-firmware) | eine neue Firmware aus der Vorlage, der Aufbau von `main()` |
+| [Bauen](building-firmware) | Bibliotheken, Build-Optionen, der Build für den Rechner |
+| [Prüfstand](bench) | Flashen, Konsole, Bild und Ton prüfen, Wiederherstellung |
+| [Build-Ziele](build-targets) | eine Seite je Ziel: Pins, Takt, Konsole, PIO-Plan (erzeugt) |
+| [Platinenpark](board-fleet) | die Laufzeitbeschreibungen der Platinen von frank-test und das Ziel, unter dem jede läuft (erzeugt) |
+| [Stolperfallen](gotchas) | Lektionen des Platinenparks: Symptom, Ursache, Lösung |
+| [Herkunft](provenance) | woher jede Datei stammt, was zusammengeführt wurde, was auf Hardware geprüft ist |
 | [inventory.md](https://github.com/rh1tech/murr/blob/main/docs/inventory.md) | Abweichungen zwischen den Kopien im Park (`tools/inventory.py`) |
-| [Lizenzprüfung](sdk/licence-audit) | Herkunft und Lizenz jedes Treibers |
+| [Lizenzprüfung](licence-audit) | Herkunft und Lizenz jedes Treibers |
 | [migrations/frank-test.md](https://github.com/rh1tech/murr/blob/main/docs/migrations/frank-test.md) | frank-test auf frank-sdk umstellen: der Plan |
 | [migrations/video-v2.md](https://github.com/rh1tech/murr/blob/main/docs/migrations/video-v2.md) | der Videotreiber, erweitert für PAL-Emulatoren (pico-amiga, pico-speccy): Modi, Fenster, Zeilen; der Plan und seine Etappen |
 | [migrations/pico-amiga-drivers.md](https://github.com/rh1tech/murr/blob/main/docs/migrations/pico-amiga-drivers.md) | die übrigen Treiber gegenüber pico-amiga und pico-speccy: Entscheidungen des Eigentümers, was zu erweitern ist |

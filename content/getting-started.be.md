@@ -1,7 +1,6 @@
 ---
 title: З чаго пачаць
 description: Што спатрэбіцца і першая прашыўка на новай плаце.
-weight: 1
 ---
 
 FRANK — сям’я адкрытых плат на Raspberry Pi RP2350, на якіх працуюць эмулятары ігравых прыставак і хатніх камп’ютараў, натыўныя порты гульняў і FRANK OS. Платы і іх дапаможнікі — на [frank2350.com](https://frank2350.com/be-by/hardware), прашыўкі — у [каталогу](https://frank2350.com/be-by/content/fw_consoles).

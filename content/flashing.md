@@ -1,6 +1,7 @@
 ---
 title: Flashing firmware
 description: UF2 files, BOOTSEL, picotool and the Kickstart launcher.
+section: start
 weight: 4
 ---
 

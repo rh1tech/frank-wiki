@@ -1,7 +1,8 @@
 ---
 title: Glossary
 description: RP2350, PSRAM, HSTX, PIO, BOOTSEL, UF2 and the other words of FRANK.
-weight: 10
+section: reference
+weight: 1
 ---
 
 | Word | What it means |

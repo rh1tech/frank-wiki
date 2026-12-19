@@ -1,6 +1,6 @@
 ---
 title: Консоль разработки и инструменты стенда
-source: 2a86b3434c6e
+source: 9e6a2055dd2a
 ---
 
 В сборке для разработки (`./build.sh M2`) порт USB платы служит
@@ -46,7 +46,7 @@ source: 2a86b3434c6e
 | `tools/uploaddir.py DIR /PATH PORT [--skip NAME]` | дерево каталогов на карту |
 | `tools/download.py /PATH FILE PORT` | файл с карты |
 | `tools/card.sh [PORT]` | файлы карты (`tools/sdcard.sh` собирает их в `sdcard/`) на карту |
-| `tools/fkcc` | собрать программу на ПК ([как писать программы](dev/programming)) |
+| `tools/fkcc` | собрать программу на ПК ([как писать программы](writing-programs)) |
 | `tools/gcc295/build.sh` | собрать `cc1.elf`, компилятор gcc 2.95.3 для карты |
 | `tools/gcc295/parser.sh` | заново сгенерировать парсер C gcc из `c-parse.in` (bison 1.875, в контейнере) |
 | `tests/fkas/compare.sh FKAS FILE.s...` | fkas против GNU as на ассемблере gcc 2.95 |

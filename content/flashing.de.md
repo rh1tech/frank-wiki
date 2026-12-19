@@ -1,7 +1,6 @@
 ---
 title: Firmware flashen
 description: UF2-Dateien, BOOTSEL, picotool und der Kickstart-Launcher.
-weight: 4
 ---
 
 FRANK-Firmware ist eine `.uf2`-Datei. Es gibt drei Wege, sie auf eine Platine zu bringen.

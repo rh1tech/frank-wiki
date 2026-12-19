@@ -1,6 +1,6 @@
 ---
 title: frank-dev benutzen
-source: efb057430692
+source: dfe20bc7bd59
 ---
 
 ## Der Dateimanager
@@ -55,10 +55,10 @@ Die Befehlszeile nimmt diese Befehle, ebenso Konsolenskripte:
 | `edit [file]` | die IDE |
 | `run file [args]` | einen C-Quelltext starten (von TinyCC im Speicher kompiliert), ein Projekt (`.rsp`), ein Lua-Skript, ein Objekt (`.elf`, `.o`) oder ein PicoMite-Programm (`.app`) |
 | `tcc ...` | die eigene Befehlszeile von TinyCC (`tcc -c x.c`, `tcc -o x.elf a.c b.c`) |
-| `gcc ...` | gcc 2.95.3 ([Programme schreiben](dev/programming)) |
+| `gcc ...` | gcc 2.95.3 ([Programme schreiben](writing-programs)) |
 | `uf2 file [-o x.uf2] [-b board] [-c cpu] [-p psram] [-f flash]` | ein C-Quelltext, Projekt, Objekt oder Lua-Skript als eigene Firmware, für diese Platine oder eine andere (`uf2 -l` listet sie; [unten](#ein-programm-als-firmware)) |
 | `lua [file]` | Lua: ein Skript oder die Eingabeaufforderung (`=expr` gibt aus, Strg+Z beendet) |
-| `lang` | die Sprachen auf der Karte ([Sprachen](dev/languages)); `python [file]`, `basic [file]`... startet eine davon |
+| `lang` | die Sprachen auf der Karte ([Sprachen](languages)); `python [file]`, `basic [file]`... startet eine davon |
 | `net [scan \| join SSID PASSWORD \| off \| dns HOST \| get URL [FILE]]` | das Netzwerk |
 | `font [vga \| terminus]` | die Bildschirmschrift |
 | `mode 640 \| 800` | die Auflösung |
@@ -138,7 +138,7 @@ gleich welches Fenster offen ist. gcc hat eigene Antwortdateien (`gcc @doom.gcc`
 `run script.lua`, Enter darauf, Strg+F9 in der IDE (Fehler kommen mit ihrer
 Zeile in Messages) oder einfach `lua` für die Eingabeaufforderung. Lua 5.4
 unverändert; `io`, `os` und `print` sind die der Platine (Dateien auf der Karte,
-die Uhr, der Bildschirm), und `fk` ist die API ([API](dev/api)). Strg+C hält jede
+die Uhr, der Bildschirm), und `fk` ist die API ([API](fk-api)). Strg+C hält jede
 Schleife an.
 
 ## Weitere Sprachen
@@ -148,7 +148,7 @@ Berry, Scheme, Java und Thumb-Assembler laufen von der Karte: `run file`, Enter
 auf der Datei, Strg+F9 in der IDE oder ihre Befehle (`basic`, `python`, `js`,
 `lisp`, `pascal`, `forth`, `wren`, `perl`, `tcl`, `berry`, `scheme`, `java`,
 `asm`; ohne Argumente die Eingabeaufforderung; Java-Klassen werden auf dem PC
-kompiliert). `lang` listet sie. Die Seite [Sprachen](dev/languages) beschreibt
+kompiliert). `lang` listet sie. Die Seite [Sprachen](languages) beschreibt
 jede und wie man eine weitere hinzufügt.
 
 ## Das Netzwerk
@@ -157,7 +157,7 @@ Auf dem ESP-01 läuft frank-netcard. F9, Network sucht Netze und verbindet sich;
 das Netz wird in den Einstellungen gespeichert und bei jedem Start verbunden. In
 der Befehlszeile: `net` (Zustand), `net scan`, `net join SSID PASSWORD`,
 `net off`, `net dns HOST`, `net get URL [FILE]`. Programme bekommen Wi-Fi, DNS,
-vier Sockets (TCP, TLS, UDP) und HTTP GET ([API](dev/api)).
+vier Sockets (TCP, TLS, UDP) und HTTP GET ([API](fk-api)).
 
 Sobald das Modul antwortet, wechselt die Verbindung von 115200 auf 921600 Baud
 (`AT+BAUD` von frank-netcard), etwa 90 KB/s: genug für einen Radiostream mit
@@ -194,7 +194,7 @@ Verbindungen auf). Es läuft im Thread-Modus auf seinem eigenen Stack, wie auf
 PicoMite, und Strg+C wird seinem `poll()` gemeldet; ruft es dieses nicht mehr
 auf, beendet es Strg+Break und 2 s später noch einmal trotzdem. Was fehlt:
 COM-Ports, analoge Eingänge, USER-Module. Wie man so ein Programm schreibt:
-[Programme schreiben](dev/programming#picomite-programme).
+[Programme schreiben](writing-programs#picomite-programme).
 
 ## Setup (Win+F12)
 

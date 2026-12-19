@@ -1,7 +1,6 @@
 ---
 title: Bild und Ton
 description: HDMI, DVI, VGA und Composite-TV, und wohin der Ton geht.
-weight: 7
 ---
 
 ## Bild

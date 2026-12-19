@@ -1,7 +1,6 @@
 ---
 title: З чого почати
 description: Що знадобиться і перша прошивка на новій платі.
-weight: 1
 ---
 
 FRANK — родина відкритих плат на Raspberry Pi RP2350, на яких працюють емулятори ігрових консолей і домашніх комп’ютерів, нативні порти ігор і FRANK OS. Плати та їхні посібники — на [frank2350.com](https://frank2350.com/uk-ua/hardware), прошивки — у [каталозі](https://frank2350.com/uk-ua/content/fw_consoles).

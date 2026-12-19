@@ -1,7 +1,6 @@
 ---
 title: Удзел
 description: На кожнай старонцы ёсць спасылка «Рэдагаваць» — выпраўце яе на GitHub.
-weight: 11
 ---
 
 Гэтая вікі — [рэпазіторый на GitHub](https://github.com/rh1tech/frank-wiki) з файламі Markdown, якія паказваюцца на [frank2350.com/wiki](https://frank2350.com/be-by/wiki). Палепшыць яе можа любы.
@@ -20,9 +19,12 @@ weight: 11
 ---
 title: Мая старонка
 description: Адзін радок для галоўнай старонкі вікі.
+section: using
 weight: 10
 ---
 ```
+
+`section` змяшчае старонку ў адзін з раздзелаў вікі: `start` (асновы), `using` (праца з платай), `programming` (праграмаванне), `firmware` (распрацоўка прашывак) або `reference` (даведнік); `weight` — яе месца ў раздзеле.
 
 Пераклады ляжаць побач з англійскай старонкай: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
 
