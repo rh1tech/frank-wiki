@@ -1,5 +1,6 @@
 ---
 title: Loslegen
+description: Was Sie brauchen, und die erste Firmware auf einer neuen Platine.
 weight: 1
 ---
 
