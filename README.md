@@ -7,7 +7,7 @@ English, Russian, German, Ukrainian and Belarusian.
 ## Edit
 
 Every wiki page has an **Edit this page** link: change it on GitHub and open a pull request. Once
-it is merged, frank2350.com picks it up within half an hour.
+it is merged, `.github/workflows/publish.yml` rebuilds frank2350.com with it, in a minute or two.
 
 - `content/<page>.md` is a page; its translations sit next to it: `<page>.ru.md`, `<page>.de.md`,
   `<page>.uk.md`, `<page>.be.md`. `content/index.md` is the wiki's front page.

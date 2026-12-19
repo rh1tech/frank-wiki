@@ -10,7 +10,7 @@ This wiki is a [GitHub repository](https://github.com/rh1tech/frank-wiki) of Mar
 
 1. Click **Edit this page** at the bottom of the page.
 2. GitHub opens the file. Make your change and propose it: GitHub forks the repository for you and opens a pull request.
-3. Once it is merged, the site picks it up within half an hour.
+3. Once it is merged, the site rebuilds with it in a minute or two.
 
 ## Add a page
 

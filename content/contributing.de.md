@@ -10,7 +10,7 @@ Dieses Wiki ist ein [GitHub-Repository](https://github.com/rh1tech/frank-wiki) a
 
 1. Klicken Sie unten auf der Seite auf **Diese Seite bearbeiten**.
 2. GitHub öffnet die Datei. Nehmen Sie die Änderung vor und schlagen Sie sie vor: GitHub forkt das Repository für Sie und öffnet einen Pull Request.
-3. Nach dem Merge übernimmt die Website die Änderung innerhalb einer halben Stunde.
+3. Nach dem Merge baut sich die Website in ein, zwei Minuten damit neu.
 
 ## Eine Seite hinzufügen
 

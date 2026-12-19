@@ -1,0 +1,62 @@
+name: Publish to frank2350.com/wiki
+
+# A push to main (a merged pull request too) rebuilds frank2350.com with
+# these pages, on rbx1: from the site's source as its last deploy left it
+# (/var/www/rh1/frank2350.com/source), so this repository needs no access
+# to the site's.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publish-wiki
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Rebuild frank2350.com
+    runs-on: [self-hosted, Linux, X64, frank-wiki-deploy]
+    timeout-minutes: 15
+    env:
+      DEPLOY_ROOT: /var/www/rh1/frank2350.com
+      RELEASE_KEEP: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # each page's date: its last commit
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: The site, with these pages
+        run: |
+          test -f "$DEPLOY_ROOT/source/package.json" || { echo "no site source yet: deploy frank2350.com once"; exit 1; }
+          site="$RUNNER_TEMP/site"
+          rsync -a --delete "$DEPLOY_ROOT/source/" "$site/"
+          cd "$site"
+          bun install --frozen-lockfile
+          WIKI_SRC="$GITHUB_WORKSPACE" node scripts/sync-wiki.mjs
+          bun run build
+          test -f dist/wiki/index.html
+
+      - name: Stage and swap
+        run: |
+          id="wiki-$(date -u +%Y%m%d-%H%M%S)-$(git rev-parse --short=12 HEAD)"
+          dir="$DEPLOY_ROOT/releases/$id"
+          mkdir -p "$dir"
+          rsync -a --delete "$RUNNER_TEMP/site/dist/" "$dir/"
+          ln -s "$dir" "$DEPLOY_ROOT/.current.wiki.$$"
+          # the site's own deploy swaps too: one at a time
+          flock "$DEPLOY_ROOT/.deploy.lock" mv -Tf "$DEPLOY_ROOT/.current.wiki.$$" "$DEPLOY_ROOT/current"
+          echo "published $id"
+
+      - name: Prune old releases
+        run: |
+          cur=$(readlink -f "$DEPLOY_ROOT/current")
+          ls -1tr "$DEPLOY_ROOT/releases" | head -n -"$RELEASE_KEEP" | while read -r r; do
+            [ "$(readlink -f "$DEPLOY_ROOT/releases/$r")" = "$cur" ] || rm -rf -- "$DEPLOY_ROOT/releases/$r"
+          done
+
+      - name: Check
+        run: curl -fsS -o /dev/null https://frank2350.com/wiki/ && echo "public OK" || echo "public check skipped"
