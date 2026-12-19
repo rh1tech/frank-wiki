@@ -1,22 +1,19 @@
 # frank-wiki
 
-The FRANK wiki, at **[wiki.frank2350.com](https://wiki.frank2350.com)**: boards, firmware and
-how-tos for [FRANK](https://frank2350.com), the RP2350 retro platform. Markdown pages built with
-[Hugo](https://gohugo.io/) and the [Hextra](https://imfing.github.io/hextra/) theme, in English,
-Russian, German, Ukrainian and Belarusian.
+The FRANK wiki: boards, firmware and how-tos for [FRANK](https://frank2350.com), the RP2350 retro
+platform. Plain Markdown pages, shown at **[frank2350.com/wiki](https://frank2350.com/wiki)** in
+English, Russian, German, Ukrainian and Belarusian.
 
 ## Edit
 
-Every page has an **Edit this page** link: change it on GitHub and open a pull request. Pages live
-in `content/`; a translation sits next to its English page (`page.ru.md`, `page.de.md`,
-`page.uk.md`, `page.be.md`). See [Contributing](https://wiki.frank2350.com/docs/contributing).
+Every wiki page has an **Edit this page** link: change it on GitHub and open a pull request. Once
+it is merged, frank2350.com picks it up within half an hour.
 
-## Build
+- `content/<page>.md` is a page; its translations sit next to it: `<page>.ru.md`, `<page>.de.md`,
+  `<page>.uk.md`, `<page>.be.md`. `content/index.md` is the wiki's front page.
+- The header holds `title`, a one-line `description` (shown on the front page) and `weight`
+  (the order in the menu).
+- Link to another page by its name: `[Boards](boards)`, `[Board codes](boards#board-codes)`.
+- Notes and warnings: `> [!NOTE]` and `> [!WARNING]`, as on GitHub.
 
-```sh
-hugo server          # http://localhost:1313, reloads as you edit
-hugo --gc --minify   # the site into public/
-```
-
-Needs Hugo 0.146 or newer and Go (Hextra is a Hugo module). A push to `main` deploys
-(`.github/workflows/deploy.yml`).
+See [Contributing](https://frank2350.com/wiki/contributing).
