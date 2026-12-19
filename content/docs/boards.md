@@ -1,0 +1,35 @@
+---
+title: Boards
+weight: 2
+---
+
+The current boards, with their guides, gerbers, BOMs and schematics, are on [frank2350.com/hardware](https://frank2350.com/hardware).
+
+| Board | Size | Compute | Good for |
+|---|---|---|---|
+| [FRANK Next](https://frank2350.com/hardware/frank-next) | 99 × 54 mm, 4 layers | RP2350B + RP2350A | The flagship: two chips, WiFi and Bluetooth |
+| [FRANK PGA](https://frank2350.com/hardware/frank-pga) | 100 × 95 mm, 2 layers | Pimoroni PGA2350 | Every output, hand-solderable |
+| [FRANK Mini](https://frank2350.com/hardware/frank-mini) | 85.6 × 54 mm, 4 layers | RP2350A | Credit-card size, full feature set |
+| [FRANK Oldskool](https://frank2350.com/hardware/frank-oldskool) | 100 × 100 mm, 2 layers | Pimoroni PGA2350 | Built your way, through-hole friendly |
+| [FRANK Nano](https://frank2350.com/hardware/frank-nano) | 42 × 35 mm, 4 layers | RP2350A | The smallest |
+| [FRANK Z0](https://frank2350.com/hardware/frank-z0) | 65 × 30 mm, 4 layers | RP2350B | Raspberry Pi Zero size, with a codec |
+
+## Board codes
+
+Firmware is built per pinout, and its file names carry a [frank-sdk](https://github.com/rh1tech/frank-sdk) board code, e.g. `m2_frank-blood_hdmi_504_1_06.uf2`.
+
+| Code | Board |
+|---|---|
+| `m2` | FRANK M2 pinout: FRANK PGA, FRANK Mini, FRANK Oldskool |
+| `m1` | Murmulator M1 pinout |
+| `nb`, `na` | FRANK Next rev B, rev A |
+| `fn` | FRANK Nano |
+| `fz` | FRANK Z0 |
+| `z0` | Waveshare RP2350-PiZero |
+| `af` | Adafruit Fruit Jam |
+| `ol` | Olimex RP2350pc |
+| `pc` | Olimex PICO-PC |
+
+Older names add the chip: `m2p2` is M2 on an RP2350, `m1p1` is M1 on an RP2040.
+
+The rest of the name says the video output (`hdmi`, `vga`, `composite`) and the clock in MHz: `504` is the fast build, `252` or `378` the safe one when a board or a PSRAM chip does not keep up.

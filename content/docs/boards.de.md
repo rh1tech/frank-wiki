@@ -1,0 +1,35 @@
+---
+title: Platinen
+weight: 2
+---
+
+Die aktuellen Platinen mit Anleitungen, Gerber-Dateien, Stücklisten und Schaltplänen stehen auf [frank2350.com/de-de/hardware](https://frank2350.com/de-de/hardware).
+
+| Platine | Größe | Rechenkern | Gut für |
+|---|---|---|---|
+| [FRANK Next](https://frank2350.com/de-de/hardware/frank-next) | 99 × 54 mm, 4 Lagen | RP2350B + RP2350A | Das Flaggschiff: zwei Chips, WLAN und Bluetooth |
+| [FRANK PGA](https://frank2350.com/de-de/hardware/frank-pga) | 100 × 95 mm, 2 Lagen | Pimoroni PGA2350 | Alle Ausgänge, von Hand lötbar |
+| [FRANK Mini](https://frank2350.com/de-de/hardware/frank-mini) | 85,6 × 54 mm, 4 Lagen | RP2350A | Scheckkartengröße, voller Funktionsumfang |
+| [FRANK Oldskool](https://frank2350.com/de-de/hardware/frank-oldskool) | 100 × 100 mm, 2 Lagen | Pimoroni PGA2350 | Nach Ihrer Wahl aufgebaut, durchsteckfreundlich |
+| [FRANK Nano](https://frank2350.com/de-de/hardware/frank-nano) | 42 × 35 mm, 4 Lagen | RP2350A | Der kleinste |
+| [FRANK Z0](https://frank2350.com/de-de/hardware/frank-z0) | 65 × 30 mm, 4 Lagen | RP2350B | Raspberry-Pi-Zero-Größe, mit Codec |
+
+## Platinencodes
+
+Firmware wird pro Pin-Belegung gebaut, und ihre Dateinamen tragen einen [frank-sdk](https://github.com/rh1tech/frank-sdk)-Platinencode, z. B. `m2_frank-blood_hdmi_504_1_06.uf2`.
+
+| Code | Platine |
+|---|---|
+| `m2` | FRANK-M2-Belegung: FRANK PGA, FRANK Mini, FRANK Oldskool |
+| `m1` | Murmulator-M1-Belegung |
+| `nb`, `na` | FRANK Next Revision B, Revision A |
+| `fn` | FRANK Nano |
+| `fz` | FRANK Z0 |
+| `z0` | Waveshare RP2350-PiZero |
+| `af` | Adafruit Fruit Jam |
+| `ol` | Olimex RP2350pc |
+| `pc` | Olimex PICO-PC |
+
+Ältere Namen nennen auch den Chip: `m2p2` ist M2 auf einem RP2350, `m1p1` ist M1 auf einem RP2040.
+
+Der Rest des Namens nennt den Videoausgang (`hdmi`, `vga`, `composite`) und den Takt in MHz: `504` ist der schnelle Build, `252` oder `378` der sichere, wenn eine Platine oder ein PSRAM-Chip nicht mithält.
