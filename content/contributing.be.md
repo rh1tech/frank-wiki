@@ -1,7 +1,7 @@
 ---
 title: Удзел
 description: На кожнай старонцы ёсць спасылка «Рэдагаваць» — выпраўце яе на GitHub.
-weight: 6
+weight: 11
 ---
 
 Гэтая вікі — [рэпазіторый на GitHub](https://github.com/rh1tech/frank-wiki) з файламі Markdown, якія паказваюцца на [frank2350.com/wiki](https://frank2350.com/be-by/wiki). Палепшыць яе можа любы.

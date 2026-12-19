@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: No picture, no sound, no keyboard — the usual suspects.
-weight: 5
+weight: 9
 ---
 
 ## No picture

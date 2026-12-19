@@ -1,7 +1,7 @@
 ---
 title: Contributing
 description: Every page has an Edit link — fix it on GitHub.
-weight: 6
+weight: 11
 ---
 
 This wiki is a [GitHub repository](https://github.com/rh1tech/frank-wiki) of Markdown files, shown on [frank2350.com/wiki](https://frank2350.com/wiki). Anyone can improve it.

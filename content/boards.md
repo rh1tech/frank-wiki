@@ -15,6 +15,22 @@ The current boards, with their guides, gerbers, BOMs and schematics, are on [fra
 | [FRANK Nano](https://frank2350.com/hardware/frank-nano) | 42 × 35 mm, 4 layers | RP2350A | The smallest |
 | [FRANK Z0](https://frank2350.com/hardware/frank-z0) | 65 × 30 mm, 4 layers | RP2350B | Raspberry Pi Zero size, with a codec |
 
+## What each board has
+
+| | Next | PGA | Mini | Oldskool | Nano | Z0 |
+|---|---|---|---|---|---|---|
+| HDMI | ✓ | ✓ | ✓ | ✓ or VGA | ✓ | mini HDMI |
+| VGA | | ✓ | ✓ | ✓ or HDMI | | |
+| Composite (TV) | | ✓ | | | | |
+| Sound | codec: speaker, headphones | DAC, line out | DAC, line out | DAC, line out | HDMI | codec: speaker, headphones |
+| USB host | 3 × USB-A | 4 × USB-A | 2 × USB-A | 4 or 1 × USB-A | USB-C | USB-C |
+| PS/2 | | ✓ | ✓ | ✓ | | |
+| NES pad | | | ✓ | DB9 | | |
+| WiFi | RM2 (and Bluetooth) | ESP-01 | ESP-01S | ESP-01 | | |
+| Clock (RTC) | ✓ | ✓ | ✓ | | | |
+| Tape input | ✓ | ✓ | ✓ | ✓ | | |
+| PSRAM | 8 MB × 2 | 8 MB | 8 MB | 8 MB | 8 MB | 8 MB |
+
 ## Board codes
 
 Firmware is built per pinout, and its file names carry a [frank-sdk](https://github.com/rh1tech/frank-sdk) board code, e.g. `m2_frank-blood_hdmi_504_1_06.uf2`.

@@ -1,7 +1,7 @@
 ---
 title: Участие
 description: На каждой странице есть ссылка «Редактировать» — исправьте её на GitHub.
-weight: 6
+weight: 11
 ---
 
 Эта вики — [репозиторий на GitHub](https://github.com/rh1tech/frank-wiki) с файлами Markdown, которые показываются на [frank2350.com/wiki](https://frank2350.com/ru-ru/wiki). Улучшить её может любой.

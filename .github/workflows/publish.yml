@@ -3,10 +3,13 @@ name: Publish to frank2350.com/wiki
 # A push to main (a merged pull request too) rebuilds frank2350.com with
 # these pages, on rbx1: from the site's source as its last deploy left it
 # (/var/www/rh1/frank2350.com/source), so this repository needs no access
-# to the site's.
+# to the site's. The wiki also shows the docs of rh1tech/murr (the SDK) and
+# rh1tech/frank-dev: once an hour, a change there rebuilds it too.
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '23 * * * *'
   workflow_dispatch:
 
 concurrency:
@@ -27,9 +30,23 @@ jobs:
         with:
           fetch-depth: 0   # each page's date: its last commit
 
+      # on the hourly run: only when the SDK's or frank-dev's docs moved on since the last build
+      - name: Anything new?
+        id: new
+        run: |
+          heads="$(git ls-remote https://github.com/rh1tech/murr.git refs/heads/main | cut -f1) $(git ls-remote https://github.com/rh1tech/frank-dev.git refs/heads/main | cut -f1) $(git rev-parse HEAD)"
+          echo "heads=$heads" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = schedule ] && [ "$heads" = "$(cat "$DEPLOY_ROOT/.wiki-sources" 2>/dev/null)" ]; then
+            echo "build=false" >> "$GITHUB_OUTPUT"; echo "nothing new"
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: oven-sh/setup-bun@v2
+        if: steps.new.outputs.build == 'true'
 
       - name: The site, with these pages
+        if: steps.new.outputs.build == 'true'
         run: |
           test -f "$DEPLOY_ROOT/source/package.json" || { echo "no site source yet: deploy frank2350.com once"; exit 1; }
           site="$RUNNER_TEMP/site"
@@ -41,6 +58,7 @@ jobs:
           test -f dist/wiki/index.html
 
       - name: Stage and swap
+        if: steps.new.outputs.build == 'true'
         run: |
           id="wiki-$(date -u +%Y%m%d-%H%M%S)-$(git rev-parse --short=12 HEAD)"
           dir="$DEPLOY_ROOT/releases/$id"
@@ -49,9 +67,11 @@ jobs:
           ln -s "$dir" "$DEPLOY_ROOT/.current.wiki.$$"
           # the site's own deploy swaps too: one at a time
           flock "$DEPLOY_ROOT/.deploy.lock" mv -Tf "$DEPLOY_ROOT/.current.wiki.$$" "$DEPLOY_ROOT/current"
+          echo "${{ steps.new.outputs.heads }}" > "$DEPLOY_ROOT/.wiki-sources"
           echo "published $id"
 
       - name: Prune old releases
+        if: steps.new.outputs.build == 'true'
         run: |
           cur=$(readlink -f "$DEPLOY_ROOT/current")
           ls -1tr "$DEPLOY_ROOT/releases" | head -n -"$RELEASE_KEEP" | while read -r r; do
@@ -59,4 +79,5 @@ jobs:
           done
 
       - name: Check
+        if: steps.new.outputs.build == 'true'
         run: curl -fsS -o /dev/null https://frank2350.com/wiki/ && echo "public OK" || echo "public check skipped"

@@ -1,7 +1,7 @@
 ---
 title: Mitmachen
 description: Jede Seite hat einen Bearbeiten-Link — korrigieren Sie sie auf GitHub.
-weight: 6
+weight: 11
 ---
 
 Dieses Wiki ist ein [GitHub-Repository](https://github.com/rh1tech/frank-wiki) aus Markdown-Dateien, angezeigt auf [frank2350.com/wiki](https://frank2350.com/de-de/wiki). Jeder kann es verbessern.

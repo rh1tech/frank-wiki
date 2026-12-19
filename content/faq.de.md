@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Kein Bild, kein Ton, keine Tastatur — die üblichen Verdächtigen.
-weight: 5
+weight: 9
 ---
 
 ## Kein Bild

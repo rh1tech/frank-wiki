@@ -15,6 +15,22 @@ Die aktuellen Platinen mit Anleitungen, Gerber-Dateien, Stücklisten und Schaltp
 | [FRANK Nano](https://frank2350.com/de-de/hardware/frank-nano) | 42 × 35 mm, 4 Lagen | RP2350A | Der kleinste |
 | [FRANK Z0](https://frank2350.com/de-de/hardware/frank-z0) | 65 × 30 mm, 4 Lagen | RP2350B | Raspberry-Pi-Zero-Größe, mit Codec |
 
+## Was jede Platine hat
+
+| | Next | PGA | Mini | Oldskool | Nano | Z0 |
+|---|---|---|---|---|---|---|
+| HDMI | ✓ | ✓ | ✓ | ✓ oder VGA | ✓ | Mini-HDMI |
+| VGA | | ✓ | ✓ | ✓ oder HDMI | | |
+| Composite (TV) | | ✓ | | | | |
+| Ton | Codec: Lautsprecher, Kopfhörer | DAC, Line-Ausgang | DAC, Line-Ausgang | DAC, Line-Ausgang | HDMI | Codec: Lautsprecher, Kopfhörer |
+| USB-Host | 3 × USB-A | 4 × USB-A | 2 × USB-A | 4 oder 1 × USB-A | USB-C | USB-C |
+| PS/2 | | ✓ | ✓ | ✓ | | |
+| NES-Pad | | | ✓ | DB9 | | |
+| WLAN | RM2 (und Bluetooth) | ESP-01 | ESP-01S | ESP-01 | | |
+| Uhr (RTC) | ✓ | ✓ | ✓ | | | |
+| Kassetteneingang | ✓ | ✓ | ✓ | ✓ | | |
+| PSRAM | 8 MB × 2 | 8 MB | 8 MB | 8 MB | 8 MB | 8 MB |
+
 ## Platinencodes
 
 Firmware wird pro Pin-Belegung gebaut, und ihre Dateinamen tragen einen [frank-sdk](https://github.com/rh1tech/frank-sdk)-Platinencode, z. B. `m2_frank-blood_hdmi_504_1_06.uf2`.

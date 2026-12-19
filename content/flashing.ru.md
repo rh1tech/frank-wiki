@@ -1,7 +1,7 @@
 ---
 title: Прошивка
 description: Файлы UF2, BOOTSEL, picotool и загрузчик Kickstart.
-weight: 3
+weight: 4
 ---
 
 Прошивка FRANK — это файл `.uf2`. Записать его на плату можно тремя способами.

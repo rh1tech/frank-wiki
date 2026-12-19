@@ -15,6 +15,22 @@ weight: 2
 | [FRANK Nano](https://frank2350.com/uk-ua/hardware/frank-nano) | 42 × 35 мм, 4 шари | RP2350A | Найменший |
 | [FRANK Z0](https://frank2350.com/uk-ua/hardware/frank-z0) | 65 × 30 мм, 4 шари | RP2350B | Розмір Raspberry Pi Zero, з кодеком |
 
+## Що є на кожній платі
+
+| | Next | PGA | Mini | Oldskool | Nano | Z0 |
+|---|---|---|---|---|---|---|
+| HDMI | ✓ | ✓ | ✓ | ✓ або VGA | ✓ | mini HDMI |
+| VGA | | ✓ | ✓ | ✓ або HDMI | | |
+| Композитний (ТБ) | | ✓ | | | | |
+| Звук | кодек: динамік, навушники | ЦАП, лінійний вихід | ЦАП, лінійний вихід | ЦАП, лінійний вихід | HDMI | кодек: динамік, навушники |
+| USB host | 3 × USB-A | 4 × USB-A | 2 × USB-A | 4 або 1 × USB-A | USB-C | USB-C |
+| PS/2 | | ✓ | ✓ | ✓ | | |
+| Геймпад NES | | | ✓ | DB9 | | |
+| WiFi | RM2 (і Bluetooth) | ESP-01 | ESP-01S | ESP-01 | | |
+| Годинник (RTC) | ✓ | ✓ | ✓ | | | |
+| Магнітофонний вхід | ✓ | ✓ | ✓ | ✓ | | |
+| PSRAM | 8 MB × 2 | 8 MB | 8 MB | 8 MB | 8 MB | 8 MB |
+
 ## Коди плат
 
 Прошивки збираються під розкладку виводів, і в імені файлу стоїть код плати [frank-sdk](https://github.com/rh1tech/frank-sdk), наприклад `m2_frank-blood_hdmi_504_1_06.uf2`.

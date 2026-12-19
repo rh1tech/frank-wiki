@@ -1,7 +1,7 @@
 ---
 title: Flashing firmware
 description: UF2 files, BOOTSEL, picotool and the Kickstart launcher.
-weight: 3
+weight: 4
 ---
 
 FRANK firmware is a `.uf2` file. There are three ways to put it on a board.

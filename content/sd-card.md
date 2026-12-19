@@ -1,7 +1,7 @@
 ---
 title: The SD card
 description: Where each firmware looks for its ROMs, disk images and game data.
-weight: 4
+weight: 5
 ---
 
 Use a microSD card formatted as **FAT32**. Each firmware reads its own folder; the release page and the README of a firmware say exactly which files it needs. You need your own copies of commercial game data.
