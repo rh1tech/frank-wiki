@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk), η κοινή βάση του firmware για RP2040/RP2350: πλακέτες, πλατφόρμα, οδηγοί, ο πάγκος.
-source: e6ea82600baa
+source: a780aa3a5f01
 ---
 
 Μέσα στο δέντρο ονομάζεται ακόμη frank-sdk: η διαδρομή του submodule, το CMake, το C API, οι MCP servers και η τεκμηρίωση κρατούν αυτό το όνομα.
@@ -13,7 +13,7 @@ source: e6ea82600baa
 | `M2` | Ακροδέκτες FRANK M2 / Murmulator 2.0 (FRANK, PGA, MegaFRANK, miniFRANK) | HDMI (HSTX ή PIO), VGA, composite | I2S, PWM, HDMI | USB, PS/2, NES |
 | `M1` | Murmulator 1.x + Pico 2 ("M1P2") | HDMI (PIO) | I2S, PWM, HDMI | USB, PS/2, NES |
 | `NA` + `SL` | FRANK Next αναθ. A (1.xx), master + slave (παλιότερα `NX`) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (hub) |
-| `NB` + `SB` | FRANK Next αναθ. B (2.xx), master + slave· δεν έχει φτιαχτεί ακόμη πλακέτα (η σύνδεση του slave είναι καλωδιωμένη κατοπτρικά: η αντίστροφη διάταξη του drivers/link) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (hub) |
+| `NB` + `SB` | FRANK Next αναθ. B (2.xx), master + slave (η σύνδεση του slave είναι καλωδιωμένη κατοπτρικά: η αντίστροφη διάταξη του drivers/link) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (hub) |
 | `FZ` | FRANK Z0 | HDMI (HSTX) | TLV320 (I2S), PCM5122 DAC HAT, HDMI | PIO-USB |
 | `FN` | FRANK Nano | HDMI (HSTX) | HDMI | PIO-USB |
 | `Z0` | Waveshare RP2350-PiZero | HDMI (PIO) | PCM5122 DAC HAT, μονάδα I2S, PWM, HDMI | USB / PIO-USB (PS/2 όταν δεν υπάρχει PIO-USB), NES |

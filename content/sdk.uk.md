@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk) — спільна основа прошивок для RP2040/RP2350: плати, платформа, драйвери, стенд.
-source: e6ea82600baa
+source: a780aa3a5f01
 ---
 
 Усередині дерева він і далі називається frank-sdk: шлях підмодуля, CMake, C API,
@@ -18,7 +18,7 @@ Waveshare, Adafruit та інших: описи плат, платформа (т
 | `M2` | FRANK M2 / розкладка Murmulator 2.0 (FRANK, PGA, MegaFRANK, miniFRANK) | HDMI (HSTX або PIO), VGA, композитний | I2S, ШІМ, HDMI | USB, PS/2, NES |
 | `M1` | Murmulator 1.x + Pico 2 («M1P2») | HDMI (PIO) | I2S, ШІМ, HDMI | USB, PS/2, NES |
 | `NA` + `SL` | FRANK Next ревізії A (1.xx), ведучий + ведений (раніше `NX`) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (хаб) |
-| `NB` + `SB` | FRANK Next ревізії B (2.xx), ведучий + ведений; жодної плати ще не зібрано (зв'язок веденого розведено дзеркально: зворотна розкладка drivers/link) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (хаб) |
+| `NB` + `SB` | FRANK Next ревізії B (2.xx), ведучий + ведений (зв'язок веденого розведено дзеркально: зворотна розкладка drivers/link) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (хаб) |
 | `FZ` | FRANK Z0 | HDMI (HSTX) | TLV320 (I2S), PCM5122 DAC HAT, HDMI | PIO-USB |
 | `FN` | FRANK Nano | HDMI (HSTX) | HDMI | PIO-USB |
 | `Z0` | Waveshare RP2350-PiZero | HDMI (PIO) | PCM5122 DAC HAT, модуль I2S, ШІМ, HDMI | USB / PIO-USB (PS/2, коли не PIO-USB), NES |
