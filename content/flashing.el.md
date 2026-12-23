@@ -25,4 +25,4 @@ picotool load -v -x frank-nes.uf2
 
 ## frank-kickstart
 
-Το [frank-kickstart](https://github.com/rh1tech/frank-kickstart) είναι ένας launcher που μένει στη flash: βάλτε αρχεία firmware στην κάρτα SD και διαλέξτε ένα από το μενού του. Γράφει το επιλεγμένο firmware και το εκκινεί· για να επιστρέψετε, επανεκκινήστε στο Kickstart.
+Το [frank-kickstart](https://github.com/rh1tech/frank-kickstart) είναι ένας launcher που μένει στην πλακέτα. Βάλτε αρχεία firmware στην κάρτα SD και διαλέξτε ένα από το μενού του: το γράφει και το ξεκινά. Στο επόμενο άναμμα ή reset το ίδιο firmware ξεκινά πάλι μετά από τέσσερα δευτερόλεπτα· αν πατήσετε κάποιο πλήκτρο σε αυτό το διάστημα, ανοίγει το μενού.

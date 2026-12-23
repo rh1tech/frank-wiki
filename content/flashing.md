@@ -27,4 +27,4 @@ picotool load -v -x frank-nes.uf2
 
 ## frank-kickstart
 
-[frank-kickstart](https://github.com/rh1tech/frank-kickstart) is a launcher that stays in flash: put firmware files on the SD card and pick one from its menu. It writes the chosen firmware and starts it; to come back, restart into Kickstart.
+[frank-kickstart](https://github.com/rh1tech/frank-kickstart) is a launcher that stays on the board. Put firmware files on the SD card and pick one from its menu: it writes the firmware and starts it. At the next power-on or reset it starts that firmware again after four seconds; press any key in that time to get the menu.

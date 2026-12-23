@@ -13,7 +13,7 @@ description: HDMI, DVI, VGA und Composite-TV, und wohin der Ton geht.
 | Composite (TV) | Ein Pin, GPIO30 auf FRANK PGA | FRANK PGA |
 
 - HDMI und VGA teilen sich GPIO12–19: Ein Firmware-Build treibt einen davon. Nimm die `.uf2` mit `hdmi`, `vga` oder `composite` im Namen.
-- HDMI überträgt auch den Ton. Ein **DVI**-Build sendet nur das Bild, für alte Monitore, die die Zusatzdaten von HDMI nicht mögen.
+- HDMI überträgt auch Ton, aber manche alten Monitore kommen mit diesen Zusatzdaten nicht zurecht. Die meiste Firmware sendet deshalb ein einfaches **DVI**-Bild, bis du HDMI als Tonausgang wählst (**F12**).
 - Composite braucht den 504-MHz-Build.
 - FRANK Oldskool hat entweder HDMI oder VGA bestückt: Für VGA schließt du JP3, JP4 und JP5 und bestückst die VGA-Widerstandswerte ([seine Anleitung](https://frank2350.com/de-de/hardware/frank-oldskool)).
 

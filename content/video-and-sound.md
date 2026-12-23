@@ -15,7 +15,7 @@ weight: 2
 | Composite (TV) | One pin, GPIO30 on FRANK PGA | FRANK PGA |
 
 - HDMI and VGA share GPIO12–19: a firmware build drives one of them. Pick the `.uf2` with `hdmi`, `vga` or `composite` in its name.
-- HDMI carries sound. A **DVI** build sends the picture only, for old monitors that do not like HDMI's extra data.
+- HDMI carries sound, but some old monitors do not like the extra data. Most firmware therefore send a plain **DVI** picture until you choose HDMI as the sound output (**F12**).
 - Composite needs the 504 MHz build.
 - FRANK Oldskool has either HDMI or VGA fitted: for VGA, close JP3, JP4 and JP5 and fit the VGA resistor values ([its guide](https://frank2350.com/hardware/frank-oldskool)).
 
