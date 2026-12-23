@@ -2,7 +2,7 @@
 
 The FRANK wiki: boards, firmware and how-tos for [FRANK](https://frank2350.com), the RP2350 retro
 platform. Plain Markdown pages, shown at **[frank2350.com/wiki](https://frank2350.com/wiki)** in
-English, Russian, German, Ukrainian and Belarusian.
+English, Russian, German, Ukrainian, Belarusian and Greek.
 
 ## Edit
 
@@ -10,7 +10,7 @@ Every wiki page has an **Edit this page** link: change it on GitHub and open a p
 it is merged, `.github/workflows/publish.yml` rebuilds frank2350.com with it, in a minute or two.
 
 - `content/<page>.md` is a page; its translations sit next to it: `<page>.ru.md`, `<page>.de.md`,
-  `<page>.uk.md`, `<page>.be.md`. `content/index.md` is the wiki's front page.
+  `<page>.uk.md`, `<page>.be.md`, `<page>.el.md`. `content/index.md` is the wiki's front page.
 - The header holds `title`, a one-line `description` (shown on the front page), `section` (the
   wiki's section: `start`, `using`, `programming`, `firmware` or `reference`) and `weight` (the
   order in it); translations need only `title` and `description`.
