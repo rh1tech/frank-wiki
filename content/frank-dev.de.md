@@ -1,7 +1,7 @@
 ---
 title: frank-dev
 description: Ein Programmierarbeitsplatz direkt auf der Platine: Dateimanager, IDE, C-Compiler, Lua und weitere Sprachen, und die API <fk.h>.
-source: e609eacaf8d3
+source: 1c2bf2ecd5f7
 ---
 
 Ein Programmierarbeitsplatz für die FRANK-Platinen mit RP2350. Er startet in
@@ -241,8 +241,8 @@ Beispiele
   Mitwirkenden von [SDLPoP](https://github.com/NagyD/SDLPoP); die Portierung auf
   die Platine aus [frank-prince](https://github.com/rh1tech/frank-prince);
   **Sean Barrett**: stb_image und stb_vorbis
-- ZX Spectrum: **Marat Fayzullin** (der Z80-Kern), **Andre Weissflog**
-  ([chips](https://github.com/floooh/chips)), FRANK OS (der Thumb-2-Dispatcher)
+- ZX Spectrum: [z80-core](https://github.com/rh1tech/z80-core) (der Z80),
+  **Andre Weissflog** ([chips](https://github.com/floooh/chips)), FRANK OS
 
 ## Lizenzen
 

@@ -1,6 +1,6 @@
 ---
 title: frank-dev benutzen
-source: dfe20bc7bd59
+source: a7d090c1bbaa
 ---
 
 ## Der Dateimanager
@@ -308,7 +308,7 @@ Videoausgang und Takten:
 |---|---|
 | Board | M1 (Murmulator 1, Pico 2), M2, NA (FRANK Next), Z0 (Waveshare PiZero), FZ (FRANK Z0), FN (FRANK Nano), OL (Olimex RP2350pc) |
 | Output | HDMI (über HSTX oder über PIO, je nach Platine), VGA, wo die Platine ein Widerstandsnetz hat (M1, M2) |
-| CPU | 252, 378 oder 504 MHz: Alle drei teilen die Videotakte; die Kernspannung folgt (1,1, 1,5, 1,65 V) |
+| CPU | 378 oder 504 MHz: Die Videotakte teilen beide; die Kernspannung folgt (1,5, 1,65 V) |
 | PSRAM, flash | nicht schneller als das; das Beste für jede Platine wird zuerst angeboten |
 
 Platine und Videoausgang werden beim Bauen der Firmware festgelegt, daher hat jedes

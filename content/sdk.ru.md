@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk) — общая основа прошивок для RP2040/RP2350: платы, платформа, драйверы, стенд.
-source: 2b6d60d92eb4
+source: e6ea82600baa
 ---
 
 Внутри дерева он по-прежнему называется frank-sdk: путь подмодуля, CMake, C API,
@@ -23,12 +23,12 @@ Waveshare, Adafruit и других: описания плат, платформ
 | `FN` | FRANK Nano | HDMI (HSTX) | HDMI | PIO-USB |
 | `Z0` | Waveshare RP2350-PiZero | HDMI (PIO) | PCM5122 DAC HAT, модуль I2S, ШИМ, HDMI | USB / PIO-USB (PS/2, когда не PIO-USB), NES |
 | `DV` | Pimoroni Pico DV Demo Base + Pico Plus 2 (DVp2, стендовая плата pico-amiga) | HDMI (PIO) | I2S (PCM5100A), ШИМ, HDMI | USB, PS/2 |
-| `PC` | Olimex PICO-PC + Pico 2 | HDMI (HSTX), VGA | ШИМ, HDMI | USB, PS/2, NES |
+| `OP` | Olimex PICO-OP + Pico 2 | HDMI (HSTX), VGA | ШИМ, HDMI | USB, PS/2, NES |
 | `TW` | UKTailwind Pico Computer 3 — **нестабильна** (не работает на 504 МГц; cmake отказывается от неё без `-DFRANK_ALLOW_UNSTABLE=ON`) | HDMI (HSTX) | PCM5102A (I2S), HDMI | USB (хаб); PS/2, NES на её разъёме ввода-вывода |
 | `OL` | Olimex RP2350pc (свой RP2350B; не носитель PICO-PC) | HDMI (HSTX, свой порядок пар) | ES8311 (I2S), HDMI | USB (хаб) |
 | `AF` | Adafruit Fruit Jam (здесь ещё не запускалась) | HDMI (HSTX) | TLV320 (I2S), HDMI | PIO-USB |
 | `GA`, `GB`, `XT` | любая плата из набора, определяемая во время работы (образы frank-test; XT = xt8086, без консоли) | как у прошивки | как у прошивки | как у прошивки |
-| `M1P1`, `M2P1`, `PCP1`, `Z0P1` | те же носители (Murmulator 1.x, 2.0, Olimex PICO-PC, Waveshare RP2040-PiZero) с Pico на RP2040; запуск в работе, здесь ещё не запускались ([видео RP2040](rp2040-video)) | HDMI, DVI (PIO); VGA (кроме Z0P1); композитный (M1P1, M2P1) | в работе | в работе |
+| `M1P1`, `M2P1`, `OPP1`, `Z0P1` | те же носители (Murmulator 1.x, 2.0, Olimex PICO-OP, Waveshare RP2040-PiZero) с Pico на RP2040; запуск в работе, здесь ещё не запускались ([видео RP2040](rp2040-video)) | HDMI, DVI (PIO); VGA (кроме Z0P1); композитный (M1P1, M2P1) | в работе | в работе |
 | `HOST` | компьютер (SDL2): `cmake -S host -DAPP_DIR=...` | окно | SDL | клавиатура, мышь |
 
 Каждый выход HDMI передаёт звук (острова данных) или работает как DVI

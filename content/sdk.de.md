@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk), die gemeinsame Grundlage der Firmwares für RP2040/RP2350: Platinen, Plattform, Treiber, Prüfstand.
-source: 2b6d60d92eb4
+source: e6ea82600baa
 ---
 
 Im Baum heißt es weiterhin frank-sdk: Submodulpfad, CMake, C-API, MCP-Server
@@ -24,12 +24,12 @@ prüfen.
 | `FN` | FRANK Nano | HDMI (HSTX) | HDMI | PIO-USB |
 | `Z0` | Waveshare RP2350-PiZero | HDMI (PIO) | PCM5122 DAC HAT, I2S-Modul, PWM, HDMI | USB / PIO-USB (PS/2, wenn nicht PIO-USB), NES |
 | `DV` | Pimoroni Pico DV Demo Base + Pico Plus 2 (DVp2, die Prüfstandsplatine von pico-amiga) | HDMI (PIO) | I2S (PCM5100A), PWM, HDMI | USB, PS/2 |
-| `PC` | Olimex PICO-PC + Pico 2 | HDMI (HSTX), VGA | PWM, HDMI | USB, PS/2, NES |
+| `OP` | Olimex PICO-OP + Pico 2 | HDMI (HSTX), VGA | PWM, HDMI | USB, PS/2, NES |
 | `TW` | UKTailwind Pico Computer 3, **instabil** (läuft nicht mit 504 MHz; cmake lehnt sie ohne `-DFRANK_ALLOW_UNSTABLE=ON` ab) | HDMI (HSTX) | PCM5102A (I2S), HDMI | USB (Hub); PS/2, NES an ihrer E/A-Leiste |
 | `OL` | Olimex RP2350pc (eigener RP2350B; nicht der Träger PICO-PC) | HDMI (HSTX, eigene Paarreihenfolge) | ES8311 (I2S), HDMI | USB (Hub) |
 | `AF` | Adafruit Fruit Jam (hier noch nicht in Betrieb genommen) | HDMI (HSTX) | TLV320 (I2S), HDMI | PIO-USB |
 | `GA`, `GB`, `XT` | jede Platine der Auswahl, zur Laufzeit erkannt (Images von frank-test; XT = xt8086, ohne Konsole) | wie die Firmware | wie die Firmware | wie die Firmware |
-| `M1P1`, `M2P1`, `PCP1`, `Z0P1` | dieselben Träger (Murmulator 1.x, 2.0, Olimex PICO-PC, Waveshare RP2040-PiZero) mit einem Pico mit RP2040; Inbetriebnahme läuft, hier noch nicht in Betrieb ([RP2040-Video](rp2040-video)) | HDMI, DVI (PIO); VGA (außer Z0P1); Composite (M1P1, M2P1) | in Arbeit | in Arbeit |
+| `M1P1`, `M2P1`, `OPP1`, `Z0P1` | dieselben Träger (Murmulator 1.x, 2.0, Olimex PICO-OP, Waveshare RP2040-PiZero) mit einem Pico mit RP2040; Inbetriebnahme läuft, hier noch nicht in Betrieb ([RP2040-Video](rp2040-video)) | HDMI, DVI (PIO); VGA (außer Z0P1); Composite (M1P1, M2P1) | in Arbeit | in Arbeit |
 | `HOST` | der Rechner (SDL2): `cmake -S host -DAPP_DIR=...` | ein Fenster | SDL | Tastatur, Maus |
 
 Jeder HDMI-Ausgang überträgt Ton (Dateninseln) oder arbeitet als DVI

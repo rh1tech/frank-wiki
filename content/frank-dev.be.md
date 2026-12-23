@@ -1,7 +1,7 @@
 ---
 title: frank-dev
 description: Працоўнае месца праграміста проста на плаце: файлавы менеджар, IDE, кампілятары C, Lua і іншыя мовы, і API <fk.h>.
-source: e609eacaf8d3
+source: 1c2bf2ecd5f7
 ---
 
 Працоўнае месца праграміста для плат FRANK на RP2350. Яно запускаецца ў
@@ -235,8 +235,8 @@ PicoMite
   [SDLPoP](https://github.com/NagyD/SDLPoP); перанос на плату з
   [frank-prince](https://github.com/rh1tech/frank-prince); **Sean Barrett**:
   stb_image і stb_vorbis
-- ZX Spectrum: **Marat Fayzullin** (ядро Z80), **Andre Weissflog**
-  ([chips](https://github.com/floooh/chips)), FRANK OS (дыспетчар Thumb-2)
+- ZX Spectrum: [z80-core](https://github.com/rh1tech/z80-core) (Z80),
+  **Andre Weissflog** ([chips](https://github.com/floooh/chips)), FRANK OS
 
 ## Ліцэнзіі
 

@@ -1,6 +1,6 @@
 ---
 title: Stolperfallen
-source: 3fbb443e3c13
+source: a61a479d6dac
 ---
 
 Je eine Lektion: Symptom, Ursache, Lösung, wo sie gefunden wurde. Der MCP frank-docs liefert sie (`gotchas`).
@@ -54,6 +54,16 @@ Je eine Lektion: Symptom, Ursache, Lösung, wo sie gefunden wurde. Der MCP frank
 **Lösung.** frank_xip_fresh (platform/clocks.c) schaltet clk_sys auf clk_ref, bevor es die Spannung anfasst; die Taktkonfiguration des SDK schaltet ihn wieder auf einen PLL.
 
 **Gefunden in:** frank-dev.
+
+## Ein Build-Verzeichnis behält die Vorgaben, mit denen es konfiguriert wurde
+
+**Symptom.** Nach einer geänderten Vorgabe verhält sich ein Release-Image in einem Punkt wie ein altes: Die Images für Z0 betrieben den USB-Host noch drei Releases lang nur an der nativen Buchse, nachdem beide Buchsen zur Vorgabe geworden waren.
+
+**Ursache.** Eine mit `set(... CACHE ...)` (oder option) gesetzte Vorgabe wird einmal geschrieben, bei der ersten Konfiguration des Verzeichnisses. Eine geänderte Vorgabe erreicht ein bestehendes Verzeichnis nie; Build-Skripte, die `build/<board>-...` wiederverwenden, behalten den alten Wert für immer, und nichts weist darauf hin.
+
+**Lösung.** Release-Builds beginnen in leeren Verzeichnissen (`build.sh` von frank-amiga: `CLEAN=1`). Ändert sich eine Vorgabe, die Build-Verzeichnisse löschen, die sie übernommen haben. Den Wert in der `CMakeCache.txt` des Release-Verzeichnisses prüfen, nicht in CMakeLists.txt.
+
+**Gefunden in:** frank-amiga 2.00-2.02 (`FRANK_USB_HOST`, Z0).
 
 ## Composite läuft nur mit 504 MHz
 
@@ -171,7 +181,7 @@ Je eine Lektion: Symptom, Ursache, Lösung, wo sie gefunden wurde. Der MCP frank
 
 **Ursache.** Wenn Kern 0 XIP auslastet, verpasst ein Interrupt, der Code aus dem Flash holt (memcpy/memset von newlib aus libg.a, irq_set_pending, 64-Bit-Division), seine Frist, und eine DMA-Kette verpasst ihr Nachladen.
 
-**Lösung.** Handler und alles, was sie aufrufen, sind __not_in_flash_func; das Linkerskript von frank-sdk legt mem* (libc.a und libg.a) und die 64-Bit-Divisionen ins RAM. `frank check ELF handler...` listet, was ein Handler im Flash erreicht.
+**Lösung.** Handler und alles, was sie aufrufen, sind __not_in_flash_func; das Linkerskript von frank-sdk legt mem* (libc.a und libg.a) und die 64-Bit-Divisionen ins RAM. `frank check ELF handler...` listet, was ein Handler im Flash erreicht; auch eine Hilfsfunktion, die der Compiler nicht eingebettet hat, landet dort ([sram-code-calls-flash-clone](gotchas#a-static-inline-called-twice-leaves-sram-for-flash)).
 
 **Gefunden in:** frank-blood, frank-diablo.
 
@@ -294,6 +304,16 @@ Je eine Lektion: Symptom, Ursache, Lösung, wo sie gefunden wurde. Der MCP frank
 **Lösung.** frank_no_short_enums(target sources...) nur für solchen Code; gemeinsame Strukturen benutzen uint8_t/uint16_t statt eines enum-Typs.
 
 **Gefunden in:** frank-castle.
+
+## Eine zweimal aufgerufene static-inline-Funktion wandert vom SRAM ins Flash
+
+**Symptom.** Eine Bildausgabe- oder andere SRAM-Schleife wird nach einer Änderung an anderer Stelle langsamer, und nur unter Last: Ein PIO-HDMI-Bild fällt für eine Sekunde aus, sobald sich auf dem Bildschirm viel ändert, weil Zeilen beginnen, bevor sie aufgebaut sind.
+
+**Ursache.** `__not_in_flash_func` gilt für die markierte Funktion, nicht für das, was sie aufruft. Eine große `static inline`-Hilfsfunktion wird eingebettet, solange sie nur einen Aufrufer hat; kommt ein zweiter dazu, behält GCC unter Umständen eine eigenständige Kopie (`name.constprop.0`, `.isra`, `.part`, `.cold`), und die landet in `.text`, im Flash. Die SRAM-Schleife ruft jetzt über ein Veneer ins Flash, und da sich PSRAM und Flash den XIP-Cache teilen, brauchten ihre Zeilen ~18% länger.
+
+**Lösung.** `__attribute__((always_inline))` an der Hilfsfunktion, oder nur eine Aufrufstelle, oder die Hilfsfunktion selbst als `__not_in_flash_func`. `frank check ELF` meldet es (`sram-calls-flash-clone`: ein Veneer im SRAM zu einem Compiler-Klon im Flash).
+
+**Gefunden in:** frank-amiga 2.02 (Scanlines gaben `tl_active` in `video_pio.c` einen zweiten Aufrufer).
 
 ## Einige KB des SRAM-Heaps frei halten
 
