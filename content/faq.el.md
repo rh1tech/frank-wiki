@@ -7,7 +7,7 @@ description: Χωρίς εικόνα, χωρίς ήχο, χωρίς πληκτρ
 
 - Χρησιμοποιήστε το build για την έξοδό σας: `hdmi`, `vga` ή `composite` στο όνομα του αρχείου.
 - Δοκιμάστε το πιο αργό build (`252` ή `378` αντί για `504`).
-- Στο FRANK Oldskool, το VGA χρειάζεται κλειστά τα JP3, JP4 και JP5 και τις τιμές αντιστάσεων για VGA (δείτε τον [οδηγό](https://frank2350.com/hardware/frank-oldskool) του).
+- Στο FRANK Oldskool, το VGA χρειάζεται κλειστά τα JP3, JP4 και JP5 και τις τιμές αντιστάσεων για VGA (δείτε τον [οδηγό](https://frank2350.com/el-gr/hardware/frank-oldskool) του).
 
 ## Το πληκτρολόγιο δεν κάνει τίποτα
 

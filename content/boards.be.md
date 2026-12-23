@@ -7,12 +7,12 @@ description: Які FRANK сабраць і што азначаюць коды �
 
 | Плата | Памер | Вылічальнік | Для чаго |
 |---|---|---|---|
-| [FRANK Next](https://frank2350.com/be-by/hardware/frank-next) | 99 × 54 мм, 4 слаі | RP2350B + RP2350A | Флагман: два крышталі, WiFi і Bluetooth |
-| [FRANK PGA](https://frank2350.com/be-by/hardware/frank-pga) | 100 × 95 мм, 2 слаі | Pimoroni PGA2350 | Усе выхады, паяецца ўручную |
-| [FRANK Mini](https://frank2350.com/be-by/hardware/frank-mini) | 85,6 × 54 мм, 4 слаі | RP2350A | Памер банкаўскай карткі, усе магчымасці |
-| [FRANK Oldskool](https://frank2350.com/be-by/hardware/frank-oldskool) | 100 × 100 мм, 2 слаі | Pimoroni PGA2350 | Збіраецца па-свойму, сябруе з вывадным мантажом |
-| [FRANK Nano](https://frank2350.com/be-by/hardware/frank-nano) | 42 × 35 мм, 4 слаі | RP2350A | Самы маленькі |
-| [FRANK Z0](https://frank2350.com/be-by/hardware/frank-z0) | 65 × 30 мм, 4 слаі | RP2350B | Памер Raspberry Pi Zero, з кодэкам |
+| [FRANK Next](https://frank2350.com/be-by/hardware/frank-next) | 99 × 54 мм, 4 слаі | RP2350B + RP2350A | Два працэсары, WiFi і Bluetooth |
+| [FRANK PGA](https://frank2350.com/be-by/hardware/frank-pga) | 100 × 95 мм, 2 слаі | Pimoroni PGA2350 | Усе выхады; паяецца ўручную |
+| [FRANK Mini](https://frank2350.com/be-by/hardware/frank-mini) | 85,6 × 54 мм, 4 слаі | RP2350A | Амаль усё тое ж памерам з банкаўскую картку |
+| [FRANK Oldskool](https://frank2350.com/be-by/hardware/frank-oldskool) | 100 × 100 мм, 2 слаі | Pimoroni PGA2350 | Каб спаяць самому: буйныя дэталі, ёсць з чаго выбраць |
+| [FRANK Nano](https://frank2350.com/be-by/hardware/frank-nano) | 42 × 35 мм, 4 слаі | RP2350A | Самая маленькая |
+| [FRANK Z0](https://frank2350.com/be-by/hardware/frank-z0) | 65 × 30 мм, 4 слаі | RP2350B | Памерам з Raspberry Pi Zero, з гукам на дынамік або навушнікі |
 
 ## Што ёсць на кожнай плаце
 
@@ -44,7 +44,8 @@ description: Які FRANK сабраць і што азначаюць коды �
 | `z0` | Waveshare RP2350-PiZero |
 | `af` | Adafruit Fruit Jam |
 | `ol` | Olimex RP2350pc |
-| `pc` | Olimex PICO-PC |
+| `pc`, `op` | Olimex PICO-PC |
+| `dv` | Pimoroni Pico DV Demo Base |
 
 У старых імёнах ёсць і крышталь: `m2p2` — M2 на RP2350, `m1p1` — M1 на RP2040.
 

@@ -26,7 +26,7 @@ weight: 10
 
 `section` поміщає сторінку в один з розділів вікі: `start` (основи), `using` (робота з платою), `programming` (програмування), `firmware` (розробка прошивок) або `reference` (довідник); `weight` — її місце в розділі.
 
-Переклади лежать поруч з англійською сторінкою: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
+Переклади лежать поруч з англійською сторінкою: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`, `my-page.el.md`, `my-page.bg.md`.
 
 ## Як писати
 

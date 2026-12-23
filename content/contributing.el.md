@@ -26,7 +26,7 @@ weight: 10
 
 Το `section` τοποθετεί τη σελίδα σε μία από τις ενότητες του wiki: `start` (βασικά), `using` (χρήση πλακέτας), `programming` (προγραμματισμός), `firmware` (ανάπτυξη firmware) ή `reference` (αναφορά)· το `weight` είναι η θέση της εκεί.
 
-Οι μεταφράσεις βρίσκονται δίπλα στην αγγλική σελίδα: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
+Οι μεταφράσεις βρίσκονται δίπλα στην αγγλική σελίδα: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`, `my-page.el.md`, `my-page.bg.md`.
 
 ## Καλή γραφή
 

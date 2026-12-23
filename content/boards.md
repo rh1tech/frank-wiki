@@ -9,12 +9,12 @@ The current boards, with their guides, gerbers, BOMs and schematics, are on [fra
 
 | Board | Size | Compute | Good for |
 |---|---|---|---|
-| [FRANK Next](https://frank2350.com/hardware/frank-next) | 99 × 54 mm, 4 layers | RP2350B + RP2350A | The flagship: two chips, WiFi and Bluetooth |
-| [FRANK PGA](https://frank2350.com/hardware/frank-pga) | 100 × 95 mm, 2 layers | Pimoroni PGA2350 | Every output, hand-solderable |
-| [FRANK Mini](https://frank2350.com/hardware/frank-mini) | 85.6 × 54 mm, 4 layers | RP2350A | Credit-card size, full feature set |
-| [FRANK Oldskool](https://frank2350.com/hardware/frank-oldskool) | 100 × 100 mm, 2 layers | Pimoroni PGA2350 | Built your way, through-hole friendly |
+| [FRANK Next](https://frank2350.com/hardware/frank-next) | 99 × 54 mm, 4 layers | RP2350B + RP2350A | Two processors, WiFi and Bluetooth |
+| [FRANK PGA](https://frank2350.com/hardware/frank-pga) | 100 × 95 mm, 2 layers | Pimoroni PGA2350 | Every output; you solder it by hand |
+| [FRANK Mini](https://frank2350.com/hardware/frank-mini) | 85.6 × 54 mm, 4 layers | RP2350A | Nearly everything, in the size of a bank card |
+| [FRANK Oldskool](https://frank2350.com/hardware/frank-oldskool) | 100 × 100 mm, 2 layers | Pimoroni PGA2350 | Your first soldering project: big parts, many choices |
 | [FRANK Nano](https://frank2350.com/hardware/frank-nano) | 42 × 35 mm, 4 layers | RP2350A | The smallest |
-| [FRANK Z0](https://frank2350.com/hardware/frank-z0) | 65 × 30 mm, 4 layers | RP2350B | Raspberry Pi Zero size, with a codec |
+| [FRANK Z0](https://frank2350.com/hardware/frank-z0) | 65 × 30 mm, 4 layers | RP2350B | Raspberry Pi Zero size, with sound for a speaker or headphones |
 
 ## What each board has
 
@@ -46,7 +46,8 @@ Firmware is built per pinout, and its file names carry a [frank-sdk](https://git
 | `z0` | Waveshare RP2350-PiZero |
 | `af` | Adafruit Fruit Jam |
 | `ol` | Olimex RP2350pc |
-| `pc` | Olimex PICO-PC |
+| `pc`, `op` | Olimex PICO-PC |
+| `dv` | Pimoroni Pico DV Demo Base |
 
 Older names add the chip: `m2p2` is M2 on an RP2350, `m1p1` is M1 on an RP2040.
 

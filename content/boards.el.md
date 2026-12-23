@@ -3,16 +3,16 @@ title: Πλακέτες
 description: Ποιον FRANK να φτιάξετε, και οι κωδικοί πλακετών στα ονόματα αρχείων του firmware.
 ---
 
-Οι τρέχουσες πλακέτες, με τους οδηγούς, τα gerber, τα BOM και τα σχηματικά τους, βρίσκονται στο [frank2350.com/hardware](https://frank2350.com/hardware).
+Οι τρέχουσες πλακέτες, με τους οδηγούς, τα gerber, τα BOM και τα σχηματικά τους, βρίσκονται στο [frank2350.com/hardware](https://frank2350.com/el-gr/hardware).
 
 | Πλακέτα | Μέγεθος | Επεξεργαστής | Κατάλληλη για |
 |---|---|---|---|
-| [FRANK Next](https://frank2350.com/hardware/frank-next) | 99 × 54 mm, 4 στρώσεις | RP2350B + RP2350A | Η ναυαρχίδα: δύο τσιπ, WiFi και Bluetooth |
-| [FRANK PGA](https://frank2350.com/hardware/frank-pga) | 100 × 95 mm, 2 στρώσεις | Pimoroni PGA2350 | Όλες οι έξοδοι, κολλιέται στο χέρι |
-| [FRANK Mini](https://frank2350.com/hardware/frank-mini) | 85.6 × 54 mm, 4 στρώσεις | RP2350A | Μέγεθος πιστωτικής κάρτας, πλήρεις δυνατότητες |
-| [FRANK Oldskool](https://frank2350.com/hardware/frank-oldskool) | 100 × 100 mm, 2 στρώσεις | Pimoroni PGA2350 | Συναρμολόγηση όπως θέλετε, φιλική σε εξαρτήματα διαμπερούς οπής |
-| [FRANK Nano](https://frank2350.com/hardware/frank-nano) | 42 × 35 mm, 4 στρώσεις | RP2350A | Η μικρότερη |
-| [FRANK Z0](https://frank2350.com/hardware/frank-z0) | 65 × 30 mm, 4 στρώσεις | RP2350B | Μέγεθος Raspberry Pi Zero, με codec |
+| [FRANK Next](https://frank2350.com/el-gr/hardware/frank-next) | 99 × 54 mm, 4 στρώσεις | RP2350B + RP2350A | Δύο επεξεργαστές, WiFi και Bluetooth |
+| [FRANK PGA](https://frank2350.com/el-gr/hardware/frank-pga) | 100 × 95 mm, 2 στρώσεις | Pimoroni PGA2350 | Όλες οι έξοδοι· κόλληση στο χέρι |
+| [FRANK Mini](https://frank2350.com/el-gr/hardware/frank-mini) | 85.6 × 54 mm, 4 στρώσεις | RP2350A | Σχεδόν τα πάντα, σε μέγεθος τραπεζικής κάρτας |
+| [FRANK Oldskool](https://frank2350.com/el-gr/hardware/frank-oldskool) | 100 × 100 mm, 2 στρώσεις | Pimoroni PGA2350 | Για να το κολλήσετε μόνοι σας: μεγάλα εξαρτήματα, πολλές επιλογές |
+| [FRANK Nano](https://frank2350.com/el-gr/hardware/frank-nano) | 42 × 35 mm, 4 στρώσεις | RP2350A | Το μικρότερο |
+| [FRANK Z0](https://frank2350.com/el-gr/hardware/frank-z0) | 65 × 30 mm, 4 στρώσεις | RP2350B | Όσο ένα Raspberry Pi Zero, με ήχο για ηχείο ή ακουστικά |
 
 ## Τι έχει κάθε πλακέτα
 
@@ -44,7 +44,8 @@ description: Ποιον FRANK να φτιάξετε, και οι κωδικοί 
 | `z0` | Waveshare RP2350-PiZero |
 | `af` | Adafruit Fruit Jam |
 | `ol` | Olimex RP2350pc |
-| `pc` | Olimex PICO-PC |
+| `pc`, `op` | Olimex PICO-PC |
+| `dv` | Pimoroni Pico DV Demo Base |
 
 Τα παλαιότερα ονόματα προσθέτουν το τσιπ: `m2p2` είναι το M2 με RP2350, `m1p1` το M1 με RP2040.
 

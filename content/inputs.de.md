@@ -7,7 +7,7 @@ description: USB über den Hub, PS/2, NES-Pads an DB9, Xbox-Pads und die Belegun
 
 - Jede Platine hat einen USB-Host: über einen Hub auf FRANK Next (drei USB-A), FRANK PGA (vier), FRANK Mini (zwei) und FRANK Oldskool (vier, oder einer ohne Hub); auf einem eigenen USB-C-Port, betrieben von der PIO des RP2350 (PIO-USB), auf FRANK Nano und FRANK Z0.
 - Tastaturen, Mäuse und Gamepads funktionieren, auch Geräte hinter einem eigenen Hub.
-- **FRANK PGA:** Der Schalter USB MODE wählt den USB-C-Port (zum Flashen) oder den Hub (für Geräte). Stellen Sie ihn nach dem Flashen zurück auf den Hub.
+- **FRANK PGA:** Der Schalter USB MODE wählt den USB-C-Port (zum Flashen) oder den Hub (für Geräte). Stelle ihn nach dem Flashen zurück auf den Hub.
 
 ## PS/2
 

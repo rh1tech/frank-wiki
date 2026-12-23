@@ -26,7 +26,7 @@ weight: 10
 
 `section` поставя страницата в един от разделите на уикито: `start` (основи), `using` (работа с платката), `programming`, `firmware` (разработка на фърмуер) или `reference`; `weight` е мястото ѝ там.
 
-Преводите стоят до английската страница: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
+Преводите стоят до английската страница: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`, `my-page.el.md`, `my-page.bg.md`.
 
 ## Как да пишете добре
 

@@ -3,16 +3,16 @@ title: Платки
 description: Коя платка FRANK да сглобите и какво означават кодовете на платките в имената на фърмуера.
 ---
 
-Актуалните платки с ръководствата, gerber файловете, списъците на елементите и схемите са на [frank2350.com/hardware](https://frank2350.com/hardware).
+Актуалните платки с ръководствата, gerber файловете, списъците на елементите и схемите са на [frank2350.com/hardware](https://frank2350.com/bg-bg/hardware).
 
 | Платка | Размер | Процесор | Подходяща за |
 |---|---|---|---|
-| [FRANK Next](https://frank2350.com/hardware/frank-next) | 99 × 54 mm, 4 слоя | RP2350B + RP2350A | Флагманът: два чипа, WiFi и Bluetooth |
-| [FRANK PGA](https://frank2350.com/hardware/frank-pga) | 100 × 95 mm, 2 слоя | Pimoroni PGA2350 | Всички изходи, запоява се на ръка |
-| [FRANK Mini](https://frank2350.com/hardware/frank-mini) | 85.6 × 54 mm, 4 слоя | RP2350A | Колкото кредитна карта, с пълен набор възможности |
-| [FRANK Oldskool](https://frank2350.com/hardware/frank-oldskool) | 100 × 100 mm, 2 слоя | Pimoroni PGA2350 | По ваш вкус, удобна за елементи с монтаж в отвори |
-| [FRANK Nano](https://frank2350.com/hardware/frank-nano) | 42 × 35 mm, 4 слоя | RP2350A | Най-малката |
-| [FRANK Z0](https://frank2350.com/hardware/frank-z0) | 65 × 30 mm, 4 слоя | RP2350B | С размера на Raspberry Pi Zero и с кодек |
+| [FRANK Next](https://frank2350.com/bg-bg/hardware/frank-next) | 99 × 54 mm, 4 слоя | RP2350B + RP2350A | Два процесора, WiFi и Bluetooth |
+| [FRANK PGA](https://frank2350.com/bg-bg/hardware/frank-pga) | 100 × 95 mm, 2 слоя | Pimoroni PGA2350 | Всички изходи; запоява се на ръка |
+| [FRANK Mini](https://frank2350.com/bg-bg/hardware/frank-mini) | 85.6 × 54 mm, 4 слоя | RP2350A | Почти всичко, колкото банкова карта |
+| [FRANK Oldskool](https://frank2350.com/bg-bg/hardware/frank-oldskool) | 100 × 100 mm, 2 слоя | Pimoroni PGA2350 | За самостоятелно запояване: едри части, много възможности |
+| [FRANK Nano](https://frank2350.com/bg-bg/hardware/frank-nano) | 42 × 35 mm, 4 слоя | RP2350A | Най-малкият |
+| [FRANK Z0](https://frank2350.com/bg-bg/hardware/frank-z0) | 65 × 30 mm, 4 слоя | RP2350B | Колкото Raspberry Pi Zero, със звук за говорител или слушалки |
 
 ## Какво има на всяка платка
 
@@ -44,7 +44,8 @@ description: Коя платка FRANK да сглобите и какво оз�
 | `z0` | Waveshare RP2350-PiZero |
 | `af` | Adafruit Fruit Jam |
 | `ol` | Olimex RP2350pc |
-| `pc` | Olimex PICO-PC |
+| `pc`, `op` | Olimex PICO-PC |
+| `dv` | Pimoroni Pico DV Demo Base |
 
 По-старите имена добавят и чипа: `m2p2` е M2 с RP2350, `m1p1` е M1 с RP2040.
 

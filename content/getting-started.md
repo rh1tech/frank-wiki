@@ -5,14 +5,14 @@ section: start
 weight: 1
 ---
 
-FRANK is a family of open-source boards around the Raspberry Pi RP2350 that run emulators of game consoles and home computers, native game ports and FRANK OS. The boards and their guides are on [frank2350.com](https://frank2350.com/hardware); the firmware is in the [catalogue](https://frank2350.com/content/fw_consoles).
+FRANK is a family of open-source boards built around the Raspberry Pi RP2350. They run consoles, home computers, games and FRANK OS. The boards and their guides are on [frank2350.com](https://frank2350.com/hardware); the firmware is in the [catalogue](https://frank2350.com/content/fw_consoles).
 
 ## What you need
 
 1. **A board.** Build one from the gerbers and the BOM on its page, or get one assembled. See [Boards](boards) for which one fits.
 2. **A microSD card**, FAT32. Most firmware read their ROMs, disk images and game data from it: see [The SD card](sd-card).
 3. **A display** with HDMI (every board), or VGA where the board has it.
-4. **A keyboard or a gamepad**: USB on every board, PS/2 and a DB9 NES pad on the full-size ones.
+4. **A keyboard or a gamepad**: USB on every board, PS/2 on PGA, Oldskool and Mini, NES pads on Oldskool and Mini.
 
 ## The first firmware
 

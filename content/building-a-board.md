@@ -7,6 +7,8 @@ weight: 3
 
 Every board's page on [frank2350.com/hardware](https://frank2350.com/hardware) has its gerbers, the bill of materials, the schematics and an assembly drawing. This page is what they have in common.
 
+Each board also has a build guide with pictures: which part goes where, in what order, and what to measure on the way. Never soldered before? Start with [How to solder](https://frank2350.com/hardware/soldering).
+
 ## Order the PCBs
 
 - Upload the gerbers `.zip` from the board's page to a PCB maker. They are made for JLCPCB's standard rules.
@@ -20,12 +22,6 @@ Every board's page on [frank2350.com/hardware](https://frank2350.com/hardware) h
 | FRANK PGA | By hand: two layers, 0805 parts, the RP2350B on a socketed Pimoroni PGA2350 module |
 | FRANK Oldskool | By hand: two layers, each passive takes 0805, 1206 or a through-hole part |
 | FRANK Mini, FRANK Nano, FRANK Z0, FRANK Next | Assembled by the PCB maker: an RP2350 in QFN, 0402 parts; the big through-hole connectors can be fitted by hand afterwards |
-
-## The order of work
-
-1. The smallest parts and the ICs first: regulators, the USB hub and multiplexer, level shifters, the DAC.
-2. Then the passives, then the connectors; the tall ones (VGA, DB9, stacked USB, audio jacks) last.
-3. Check the board against the assembly drawing: diodes, polarised capacitors, ICs' pin 1.
 
 ## The first power-up
 

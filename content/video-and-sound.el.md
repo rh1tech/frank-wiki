@@ -15,7 +15,7 @@ description: HDMI, DVI, VGA και τηλεόραση composite, και από �
 - HDMI και VGA μοιράζονται τα GPIO12–19: ένα build οδηγεί το ένα από τα δύο. Διαλέξτε το `.uf2` με `hdmi`, `vga` ή `composite` στο όνομα.
 - Το HDMI μεταφέρει και ήχο. Ένα build **DVI** στέλνει μόνο την εικόνα, για παλιές οθόνες που δεν τα πάνε καλά με τα πρόσθετα δεδομένα του HDMI.
 - Το composite χρειάζεται το build των 504 MHz.
-- Το FRANK Oldskool έχει είτε HDMI είτε VGA: για VGA, κλείστε τα JP3, JP4 και JP5 και βάλτε τις τιμές αντιστάσεων για VGA ([ο οδηγός του](https://frank2350.com/hardware/frank-oldskool)).
+- Το FRANK Oldskool έχει είτε HDMI είτε VGA: για VGA, κλείστε τα JP3, JP4 και JP5 και βάλτε τις τιμές αντιστάσεων για VGA ([ο οδηγός του](https://frank2350.com/el-gr/hardware/frank-oldskool)).
 
 ## Ήχος
 

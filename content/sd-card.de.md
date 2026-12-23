@@ -3,7 +3,7 @@ title: Die SD-Karte
 description: Wo jede Firmware ihre ROMs, Disk-Images und Spieldaten sucht.
 ---
 
-Verwenden Sie eine microSD-Karte in **FAT32**. Jede Firmware liest ihren eigenen Ordner; welche Dateien sie braucht, steht genau auf der Release-Seite und in der README der Firmware. Daten kommerzieller Spiele brauchen Sie in eigener Kopie.
+Verwende eine microSD-Karte in **FAT32**. Jede Firmware liest ihren eigenen Ordner; welche Dateien sie braucht, steht genau auf der Release-Seite und in der README der Firmware. Kommerzielle Spiele musst du selbst besitzen.
 
 Einige Beispiele:
 

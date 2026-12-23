@@ -15,7 +15,7 @@ description: HDMI, DVI, VGA и композитен ТВ изход и откъ�
 - HDMI и VGA споделят GPIO12–19: една версия на фърмуера управлява едното от двете. Изберете `.uf2` файла с `hdmi`, `vga` или `composite` в името.
 - HDMI пренася звук. Версията **DVI** изпраща само картина, за стари монитори, които не харесват допълнителните данни на HDMI.
 - Композитният изход иска версията за 504 MHz.
-- На FRANK Oldskool се монтира или HDMI, или VGA: за VGA затворете JP3, JP4 и JP5 и сложете резисторите за VGA ([ръководството ѝ](https://frank2350.com/hardware/frank-oldskool)).
+- На FRANK Oldskool се монтира или HDMI, или VGA: за VGA затворете JP3, JP4 и JP5 и сложете резисторите за VGA ([ръководството ѝ](https://frank2350.com/bg-bg/hardware/frank-oldskool)).
 
 ## Звук
 

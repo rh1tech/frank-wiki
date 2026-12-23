@@ -5,7 +5,9 @@ description: Das ESP-01 mit frank-netcard, das RM2-Funkmodul auf FRANK Next und 
 
 ## ESP-01
 
-FRANK PGA, FRANK Mini (ESP-01S) und FRANK Oldskool haben einen Sockel für ein **ESP-01**-WLAN-Modul. Flashen Sie das Modul mit [frank-netcard](https://github.com/rh1tech/frank-netcard): AT-Befehls-Firmware für den ESP8266, die dem RP2350 WLAN und TCP-, TLS- und UDP-Sockets über einen UART gibt.
+FRANK PGA, FRANK Mini (ESP-01S) und FRANK Oldskool haben einen Sockel für ein **ESP-01**-WLAN-Modul. Flashe das Modul mit [frank-netcard](https://github.com/rh1tech/frank-netcard): AT-Befehls-Firmware für den ESP8266, die dem RP2350 WLAN und TCP-, TLS- und UDP-Sockets über einen UART gibt.
+
+Auf FRANK PGA teilt sich das ESP-01 seine zwei Pins mit dem RS232-Anschluss: Zieh das Modul heraus, wenn du RS232 brauchst.
 
 ## RM2 (FRANK Next)
 

@@ -26,7 +26,7 @@ weight: 10
 
 `section` помещает страницу в один из разделов вики: `start` (основы), `using` (работа с платой), `programming` (программирование), `firmware` (разработка прошивок) или `reference` (справочник); `weight` — её место в разделе.
 
-Переводы лежат рядом с английской страницей: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
+Переводы лежат рядом с английской страницей: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`, `my-page.el.md`, `my-page.bg.md`.
 
 ## Как писать
 

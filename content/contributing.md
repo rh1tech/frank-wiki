@@ -28,7 +28,7 @@ weight: 10
 
 `section` puts the page in one of the wiki's sections: `start` (basics), `using` (using a board), `programming`, `firmware` (firmware development) or `reference`; `weight` is its place there.
 
-Translations sit next to the English page: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
+Translations sit next to the English page: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`, `my-page.el.md`, `my-page.bg.md`.
 
 ## Write well
 

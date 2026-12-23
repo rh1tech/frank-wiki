@@ -26,7 +26,7 @@ weight: 10
 
 `section` змяшчае старонку ў адзін з раздзелаў вікі: `start` (асновы), `using` (праца з платай), `programming` (праграмаванне), `firmware` (распрацоўка прашывак) або `reference` (даведнік); `weight` — яе месца ў раздзеле.
 
-Пераклады ляжаць побач з англійскай старонкай: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`.
+Пераклады ляжаць побач з англійскай старонкай: `my-page.ru.md`, `my-page.de.md`, `my-page.uk.md`, `my-page.be.md`, `my-page.el.md`, `my-page.bg.md`.
 
 ## Як пісаць
 
