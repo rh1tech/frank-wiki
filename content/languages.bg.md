@@ -14,10 +14,10 @@ source: 634cc54e3e6a
 | `pascal` | Turbo Pascal 5.5 (p2c към C, компилира го TinyCC) | `.pas` `.pp` | `p2c.elf`, 540 KB | 30 ms |
 | `forth` | pForth (ANS Forth) | `.fth` `.fs` `.4th` | `pforth.elf`, 54 KB | 277 ms |
 | `wren` | Wren 0.4 (класове, fibers) | `.wren` | `wren.elf`, 153 KB | 845 ms |
-| `perl` | Perl 5.40 (miniperl: целият език и модулите, написани на Perl) | `.pl` `.pm` | `perl.elf`, 3.1 MB, и `perl/lib` | 1144 ms |
+| `perl` | Perl 5.40 (miniperl: целият език и модулите, написани на Perl) | `.pl` `.pm` | `perl.elf`, 3,1 MB, и `perl/lib` | 1144 ms |
 | `tcl` | Tcl (Jim Tcl 0.84) | `.tcl` | `tcl.elf`, 235 KB | 3314 ms |
 | `berry` | Berry (класове, closures, малка бърза виртуална машина) | `.be` | `berry.elf`, 261 KB, и `berry/fk.be` | 2018 ms |
-| `scheme` | Scheme (s7: R7RS и повече) | `.scm` `.ss` | `scheme.elf`, 1.5 MB | 4805 ms |
+| `scheme` | Scheme (s7: R7RS и повече) | `.scm` `.ss` | `scheme.elf`, 1,5 MB | 4805 ms |
 | `java` | Java 8 (miniJVM; javac на компютър) | `.java` `.class` `.jar` | `java.elf`, 398 KB, и `java/minijvm_rt.jar` | 208 ms |
 | `asm` | Асемблер ARM Thumb (fkas, от фърмуера) | `.s` `.asm` | `gcc` от фърмуера | — |
 
@@ -149,7 +149,7 @@ s7 на Bill Schottstaedt: R7RS с:
 
 ### Java
 
-miniJVM на Gust: Java 8 (класове, generics, ламбда изрази, изключения, нишки, колекциите от `java.util`, `StringBuilder`, `Math`), интерпретирана от class файлове. Платката не компилира Java: `javac --release 8` на компютър срещу `build-lang/minijvm_rt.jar` (`examples/java/build.sh`), после `.class` файлът на картата. `java Hello.class`, Enter или Ctrl+F9 върху `Hello.java` изпълнява класа до него; `java app.jar Main` – jar файл. API на платката е пакетът `fk` (`import fk.Gfx;`): статични методи с имената от [api.md](fk-api) (`Gfx.line`, `Text.puts`, `Fk.beep`, `Fk.time_us`; `Text.gotoXY` и `Gfx.doubleBuffer`, защото `goto` и `double` са думи на Java), `Fk.key()` като `int[] {code, mods, hid}` или `null`, константите като `Fk.KEY_UP`. Изключение, което никой не прихваща, отива в панела Messages на IDE с реда от кода на програмата, от който идва. Стартирането отнема около 4 s (от jar файла се четат около 290 класа). Паметта на JVM е блок от 6.2 MB в PSRAM: Hello използва 4.6 MB, програма с ламбда изрази, нишка и `String.format` – 5.5 MB; над границата изпълнението завършва с „out of memory“. Как е пуснат портът, пише в `lang/java/NOTES.md`.
+miniJVM на Gust: Java 8 (класове, generics, ламбда изрази, изключения, нишки, колекциите от `java.util`, `StringBuilder`, `Math`), интерпретирана от class файлове. Платката не компилира Java: `javac --release 8` на компютър срещу `build-lang/minijvm_rt.jar` (`examples/java/build.sh`), после `.class` файлът на картата. `java Hello.class`, Enter или Ctrl+F9 върху `Hello.java` изпълнява класа до него; `java app.jar Main` – jar файл. API на платката е пакетът `fk` (`import fk.Gfx;`): статични методи с имената от [api.md](fk-api) (`Gfx.line`, `Text.puts`, `Fk.beep`, `Fk.time_us`; `Text.gotoXY` и `Gfx.doubleBuffer`, защото `goto` и `double` са думи на Java), `Fk.key()` като `int[] {code, mods, hid}` или `null`, константите като `Fk.KEY_UP`. Изключение, което никой не прихваща, отива в панела Messages на IDE с реда от кода на програмата, от който идва. Стартирането отнема около 4 s (от jar файла се четат около 290 класа). Паметта на JVM е блок от 6,2 MB в PSRAM: Hello използва 4,6 MB, програма с ламбда изрази, нишка и `String.format` – 5,5 MB; над границата изпълнението завършва с „out of memory“. Как е пуснат портът, пише в `lang/java/NOTES.md`.
 
 ## languages.ini
 

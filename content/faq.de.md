@@ -25,6 +25,6 @@ Bei den meisten Firmwares kommt der Ton anfangs aus dem Audioausgang der Platine
 - Probiere ein anderes Kabel: Viele USB-C-Kabel können nur laden.
 - Auf FRANK PGA stellst du USB MODE auf USB-C.
 
-## Die Firmware hält mit „keine Spieldaten“ an
+## Die Firmware hält mit „no game data“ an
 
 Die Dateien fehlen oder liegen im falschen Ordner: siehe [Die SD-Karte](sd-card).

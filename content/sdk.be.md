@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk) — агульная аснова прашывак для RP2040/RP2350: платы, платформа, драйверы, стэнд.
-source: a780aa3a5f01
+source: bbdc099b57d7
 ---
 
 Унутры дрэва ён па-ранейшаму называецца frank-sdk: шлях падмодуля, CMake, C API,
@@ -15,7 +15,7 @@ Waveshare, Adafruit і іншых: апісанні плат, платформа
 
 | Мэта | Плата | Відэа | Гук | Увод |
 |---|---|---|---|---|
-| `M2` | FRANK M2 / раскладка Murmulator 2.0 (FRANK, PGA, MegaFRANK, miniFRANK) | HDMI (HSTX або PIO), VGA, кампазітны | I2S, ШІМ, HDMI | USB, PS/2, NES |
+| `M2` | FRANK M2 / раскладка Murmulator 2.0 (FRANK PGA, Oldskool, Mini; старэйшыя FRANK, MegaFRANK, miniFRANK) | HDMI (HSTX або PIO), VGA, кампазітны | I2S, ШІМ, HDMI | USB, PS/2, NES |
 | `M1` | Murmulator 1.x + Pico 2 («M1P2») | HDMI (PIO) | I2S, ШІМ, HDMI | USB, PS/2, NES |
 | `NA` + `SL` | FRANK Next рэвізіі A (1.xx), вядучы + вядомы (раней `NX`) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (хаб) |
 | `NB` + `SB` | FRANK Next рэвізіі B (2.xx), вядучы + вядомы (сувязь вядомага разведзена люстрана: адваротная раскладка drivers/link) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (хаб) |

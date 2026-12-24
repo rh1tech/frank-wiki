@@ -1,7 +1,7 @@
 ---
 title: SDK (MURR)
 description: MURR (frank-sdk), die gemeinsame Grundlage der Firmwares für RP2040/RP2350: Platinen, Plattform, Treiber, Prüfstand.
-source: a780aa3a5f01
+source: bbdc099b57d7
 ---
 
 Im Baum heißt es weiterhin frank-sdk: Submodulpfad, CMake, C-API, MCP-Server
@@ -16,7 +16,7 @@ prüfen.
 
 | Ziel | Platine | Video | Ton | Eingabe |
 |---|---|---|---|---|
-| `M2` | FRANK M2 / Belegung Murmulator 2.0 (FRANK, PGA, MegaFRANK, miniFRANK) | HDMI (HSTX oder PIO), VGA, Composite | I2S, PWM, HDMI | USB, PS/2, NES |
+| `M2` | FRANK M2 / Belegung Murmulator 2.0 (FRANK PGA, Oldskool, Mini; die älteren FRANK, MegaFRANK, miniFRANK) | HDMI (HSTX oder PIO), VGA, Composite | I2S, PWM, HDMI | USB, PS/2, NES |
 | `M1` | Murmulator 1.x + Pico 2 („M1P2“) | HDMI (PIO) | I2S, PWM, HDMI | USB, PS/2, NES |
 | `NA` + `SL` | FRANK Next Revision A (1.xx), Master + Slave (früher `NX`) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (Hub) |
 | `NB` + `SB` | FRANK Next Revision B (2.xx), Master + Slave (die Verbindung des Slaves ist gespiegelt geroutet: umgekehrte Belegung von drivers/link) | HDMI (HSTX) | TLV320 (I2S), HDMI | USB (Hub) |

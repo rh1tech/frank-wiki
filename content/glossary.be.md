@@ -13,7 +13,7 @@ description: RP2350, PSRAM, HSTX, PIO, BOOTSEL, UF2 і іншыя словы FRA
 | PIO | Праграмуемыя блокі ўводу-вываду RP2350: відэа, PS/2, PIO-USB, I2S. |
 | PIO-USB | Порт USB host, зроблены на PIO (FRANK Nano, FRANK Z0). |
 | BOOTSEL | Рэжым загрузнага ПЗП з USB-дыскам для прашыўкі: утрымлівайце BOOT пры падключэнні USB. |
-| UF2 | Фармат файла прашыўкі: капіруецца на дыск BOOTSEL або загружаецца `picotool`. |
+| UF2 | Фармат файла прашыўкі: капіюецца на дыск BOOTSEL або загружаецца `picotool`. |
 | M1, M2 | Раскладкі вывадаў Murmulator; M2 агульная ў FRANK PGA, Mini і Oldskool. Гл. [Коды плат](boards#коды-плат). |
 | MURR | SDK, на якім збіраюцца прашыўкі (раней frank-sdk): гл. [SDK](sdk). |
 | Kickstart | [frank-kickstart](https://github.com/rh1tech/frank-kickstart), загрузчык прашывак з карткі SD. |

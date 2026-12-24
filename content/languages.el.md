@@ -14,10 +14,10 @@ source: 634cc54e3e6a
 | `pascal` | Turbo Pascal 5.5 (p2c σε C, το TinyCC τη μεταγλωττίζει) | `.pas` `.pp` | `p2c.elf`, 540 KB | 30 ms |
 | `forth` | pForth (ANS Forth) | `.fth` `.fs` `.4th` | `pforth.elf`, 54 KB | 277 ms |
 | `wren` | Wren 0.4 (κλάσεις, fibers) | `.wren` | `wren.elf`, 153 KB | 845 ms |
-| `perl` | Perl 5.40 (miniperl: ολόκληρη η γλώσσα, τα modules που είναι γραμμένα σε Perl) | `.pl` `.pm` | `perl.elf`, 3.1 MB, και `perl/lib` | 1144 ms |
+| `perl` | Perl 5.40 (miniperl: ολόκληρη η γλώσσα, τα modules που είναι γραμμένα σε Perl) | `.pl` `.pm` | `perl.elf`, 3,1 MB, και `perl/lib` | 1144 ms |
 | `tcl` | Tcl (Jim Tcl 0.84) | `.tcl` | `tcl.elf`, 235 KB | 3314 ms |
 | `berry` | Berry (κλάσεις, closures, μια μικρή γρήγορη VM) | `.be` | `berry.elf`, 261 KB, και `berry/fk.be` | 2018 ms |
-| `scheme` | Scheme (s7: R7RS και παραπάνω) | `.scm` `.ss` | `scheme.elf`, 1.5 MB | 4805 ms |
+| `scheme` | Scheme (s7: R7RS και παραπάνω) | `.scm` `.ss` | `scheme.elf`, 1,5 MB | 4805 ms |
 | `java` | Java 8 (miniJVM· javac σε υπολογιστή) | `.java` `.class` `.jar` | `java.elf`, 398 KB, και `java/minijvm_rt.jar` | 208 ms |
 | `asm` | Assembly ARM Thumb (fkas, του firmware) | `.s` `.asm` | το `gcc` του firmware | — |
 
@@ -149,7 +149,7 @@ Perl 5.40 ως miniperl: ολόκληρη η γλώσσα (κανονικές ε
 
 ### Java
 
-Η miniJVM του Gust: Java 8 (κλάσεις, generics, lambdas, εξαιρέσεις, νήματα, οι συλλογές του `java.util`, `StringBuilder`, `Math`) που διερμηνεύεται από αρχεία class. Η πλακέτα δεν μεταγλωττίζει Java: `javac --release 8` σε υπολογιστή με το `build-lang/minijvm_rt.jar` (`examples/java/build.sh`), και μετά το `.class` στην κάρτα. Το `java Hello.class`, ή Enter ή Ctrl+F9 στο `Hello.java`, εκτελεί την κλάση που βρίσκεται δίπλα του· το `java app.jar Main` ένα jar. Το API της πλακέτας είναι το πακέτο `fk` (`import fk.Gfx;`): στατικές μέθοδοι με ονόματα όπως στο [api.md](fk-api) (`Gfx.line`, `Text.puts`, `Fk.beep`, `Fk.time_us`· `Text.gotoXY` και `Gfx.doubleBuffer`, αφού τα `goto` και `double` ανήκουν στη Java), το `Fk.key()` ως `int[] {code, mods, hid}` ή `null`, οι σταθερές ως `Fk.KEY_UP`. Μια εξαίρεση που δεν την πιάνει κανείς πηγαίνει στο πλαίσιο Messages του IDE με τη γραμμή του κώδικα του ίδιου του προγράμματος από όπου προήλθε. Η εκκίνηση παίρνει περίπου 4 s (περίπου 290 κλάσεις διαβάζονται από το jar). Η μνήμη της JVM είναι ένα μπλοκ 6.2 MB της PSRAM: το Hello χρησιμοποιεί 4.6 MB, ένα πρόγραμμα με lambdas, ένα νήμα και `String.format` 5.5 MB· πέρα από αυτό, η εκτέλεση τελειώνει με "out of memory". Το `lang/java/NOTES.md` περιγράφει πώς η μεταφορά έφτασε να τρέχει.
+Η miniJVM του Gust: Java 8 (κλάσεις, generics, lambdas, εξαιρέσεις, νήματα, οι συλλογές του `java.util`, `StringBuilder`, `Math`) που διερμηνεύεται από αρχεία class. Η πλακέτα δεν μεταγλωττίζει Java: `javac --release 8` σε υπολογιστή με το `build-lang/minijvm_rt.jar` (`examples/java/build.sh`), και μετά το `.class` στην κάρτα. Το `java Hello.class`, ή Enter ή Ctrl+F9 στο `Hello.java`, εκτελεί την κλάση που βρίσκεται δίπλα του· το `java app.jar Main` ένα jar. Το API της πλακέτας είναι το πακέτο `fk` (`import fk.Gfx;`): στατικές μέθοδοι με ονόματα όπως στο [api.md](fk-api) (`Gfx.line`, `Text.puts`, `Fk.beep`, `Fk.time_us`· `Text.gotoXY` και `Gfx.doubleBuffer`, αφού τα `goto` και `double` ανήκουν στη Java), το `Fk.key()` ως `int[] {code, mods, hid}` ή `null`, οι σταθερές ως `Fk.KEY_UP`. Μια εξαίρεση που δεν την πιάνει κανείς πηγαίνει στο πλαίσιο Messages του IDE με τη γραμμή του κώδικα του ίδιου του προγράμματος από όπου προήλθε. Η εκκίνηση παίρνει περίπου 4 s (περίπου 290 κλάσεις διαβάζονται από το jar). Η μνήμη της JVM είναι ένα μπλοκ 6,2 MB της PSRAM: το Hello χρησιμοποιεί 4,6 MB, ένα πρόγραμμα με lambdas, ένα νήμα και `String.format` 5,5 MB· πέρα από αυτό, η εκτέλεση τελειώνει με "out of memory". Το `lang/java/NOTES.md` περιγράφει πώς η μεταφορά έφτασε να τρέχει.
 
 ## languages.ini
 

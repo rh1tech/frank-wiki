@@ -9,7 +9,7 @@ description: HDMI, DVI, VGA і кампазітны ТБ-выхад, і куды
 |---|---|---|
 | HDMI | HSTX RP2350 на GPIO12–19 | FRANK Next, FRANK PGA, FRANK Mini, FRANK Oldskool, FRANK Nano, FRANK Z0 |
 | HDMI | PIO, на платах, дзе вывады HDMI недасяжныя для HSTX | Murmulator M1, Waveshare RP2350-PiZero |
-| VGA | Рэзістыўны ЦАП на тых самых вывадах, што і HDMI | FRANK PGA, FRANK Mini, FRANK Oldskool |
+| VGA | Рэзістыўны ЛАП на тых самых вывадах, што і HDMI | FRANK PGA, FRANK Mini, FRANK Oldskool |
 | Кампазітны (ТБ) | Адзін вывад, GPIO30 на FRANK PGA | FRANK PGA |
 
 - HDMI і VGA дзеляць GPIO12–19: зборка прашыўкі працуе з адным з іх. Бярыце `.uf2` з `hdmi`, `vga` або `composite` у імені.
@@ -23,7 +23,7 @@ description: HDMI, DVI, VGA і кампазітны ТБ-выхад, і куды
 |---|---|
 | Праз HDMI | Любая плата з HDMI |
 | Кодэк TLV320DAC3100: дынамік і навушнікі | FRANK Next, FRANK Z0 |
-| ЦАП I2S (TDA1387T або TDA1545A на Oldskool) і лінейны выхад на LM358 | FRANK PGA, FRANK Mini, FRANK Oldskool |
-| ШІМ | Платы Murmulator і іншыя без ЦАП |
+| ЛАП I2S (TDA1387T або TDA1545A на Oldskool) і лінейны выхад на LM358 | FRANK PGA, FRANK Mini, FRANK Oldskool |
+| ШІМ | Платы Murmulator і іншыя без ЛАП |
 
 У большасці прашывак ёсць меню наладаў, дзе выбіраецца выхад гуку (HDMI, I2S, ШІМ).

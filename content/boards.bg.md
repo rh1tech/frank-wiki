@@ -9,7 +9,7 @@ description: Коя платка FRANK да сглобите и какво оз�
 |---|---|---|---|
 | [FRANK Next](https://frank2350.com/bg-bg/hardware/frank-next) | 99 × 54 mm, 4 слоя | RP2350B + RP2350A | Два процесора, WiFi и Bluetooth |
 | [FRANK PGA](https://frank2350.com/bg-bg/hardware/frank-pga) | 100 × 95 mm, 2 слоя | Pimoroni PGA2350 | Всички изходи; запоява се на ръка |
-| [FRANK Mini](https://frank2350.com/bg-bg/hardware/frank-mini) | 85.6 × 54 mm, 4 слоя | RP2350A | Почти всичко, колкото банкова карта |
+| [FRANK Mini](https://frank2350.com/bg-bg/hardware/frank-mini) | 85,6 × 54 mm, 4 слоя | RP2350A | Почти всичко, колкото банкова карта |
 | [FRANK Oldskool](https://frank2350.com/bg-bg/hardware/frank-oldskool) | 100 × 100 mm, 2 слоя | Pimoroni PGA2350 | За самостоятелно запояване: едри части, много възможности |
 | [FRANK Nano](https://frank2350.com/bg-bg/hardware/frank-nano) | 42 × 35 mm, 4 слоя | RP2350A | Най-малкият |
 | [FRANK Z0](https://frank2350.com/bg-bg/hardware/frank-z0) | 65 × 30 mm, 4 слоя | RP2350B | Колкото Raspberry Pi Zero, със звук за говорител или слушалки |
