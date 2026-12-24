@@ -32,7 +32,7 @@ Die aktuellen Platinen mit Anleitungen, Gerber-Dateien, Stücklisten und Schaltp
 
 ## Platinencodes
 
-Firmware wird pro Pin-Belegung gebaut, und ihre Dateinamen tragen einen [frank-sdk](https://github.com/rh1tech/frank-sdk)-Platinencode, z. B. `m2_frank-blood_hdmi_504_1_06.uf2`.
+Firmware wird pro Pin-Belegung gebaut, und ihre Dateinamen tragen einen [frank-sdk](https://github.com/rh1tech/frank-sdk)-Platinencode, z. B. `m2_frank-build_hdmi_1_00.uf2`.
 
 | Code | Platine |
 |---|---|
