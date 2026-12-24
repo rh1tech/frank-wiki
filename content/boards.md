@@ -34,7 +34,7 @@ The current boards, with their guides, gerbers, BOMs and schematics, are on [fra
 
 ## Board codes
 
-Firmware is built per pinout, and its file names carry a [frank-sdk](https://github.com/rh1tech/frank-sdk) board code, e.g. `m2_frank-blood_hdmi_504_1_06.uf2`.
+Firmware is built per pinout, and its file names carry a [frank-sdk](https://github.com/rh1tech/frank-sdk) board code, e.g. `m2_frank-build_hdmi_1_00.uf2`.
 
 | Code | Board |
 |---|---|

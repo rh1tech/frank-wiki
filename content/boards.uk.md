@@ -32,7 +32,7 @@ description: Який FRANK зібрати і що означають коди �
 
 ## Коди плат
 
-Прошивки збираються під розкладку виводів, і в імені файлу стоїть код плати [frank-sdk](https://github.com/rh1tech/frank-sdk), наприклад `m2_frank-blood_hdmi_504_1_06.uf2`.
+Прошивки збираються під розкладку виводів, і в імені файлу стоїть код плати [frank-sdk](https://github.com/rh1tech/frank-sdk), наприклад `m2_frank-build_hdmi_1_00.uf2`.
 
 | Код | Плата |
 |---|---|

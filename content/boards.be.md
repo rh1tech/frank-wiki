@@ -32,7 +32,7 @@ description: Які FRANK сабраць і што азначаюць коды �
 
 ## Коды плат
 
-Прашыўкі збіраюцца пад раскладку вывадаў, і ў імені файла стаіць код платы [frank-sdk](https://github.com/rh1tech/frank-sdk), напрыклад `m2_frank-blood_hdmi_504_1_06.uf2`.
+Прашыўкі збіраюцца пад раскладку вывадаў, і ў імені файла стаіць код платы [frank-sdk](https://github.com/rh1tech/frank-sdk), напрыклад `m2_frank-build_hdmi_1_00.uf2`.
 
 | Код | Плата |
 |---|---|
